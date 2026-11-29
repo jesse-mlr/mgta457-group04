@@ -1,2 +1,3 @@
 # mgta457-group04
-Chicago Fee Dashboard Project!
+This is our Chicago Fee Dashboard Project!
+
