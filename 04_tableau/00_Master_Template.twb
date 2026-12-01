@@ -1,0 +1,1980 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='c0c04422b3eab1c58363e6f696c521475f9fcf254660271f8164a806d52ea1c5' _.fcp.WorkbookFingerprinting.true...creator-author-id='c0c04422b3eab1c58363e6f696c521475f9fcf254660271f8164a806d52ea1c5' _.fcp.WorkbookFingerprinting.true...creator-license-type='paid' _.fcp.WorkbookFingerprinting.true...creator-machine-id='c0c04422b3eab1c58363e6f696c521475f9fcf254660271f8164a806d52ea1c5' _.fcp.WorkbookFingerprinting.true...license-type='paid' _.fcp.WorkbookFingerprinting.true...machine-id='c0c04422b3eab1c58363e6f696c521475f9fcf254660271f8164a806d52ea1c5' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <DatabricksCatalog />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Gold – star schema' inline='true' name='federated.0tyvh6k0ejmz3a1aw0aq50yjzxis' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dbc-73de439e-e8cb.cloud.databricks.com' name='databricks.1r2c6mo02y6hnf148ju5s1jshaan'>
+            <connection authentication='oauth' authentication-type='' class='databricks' dbname='group_04' instanceurl='https://dbc-73de439e-e8cb.cloud.databricks.com/oidc' oauth-config-id='default' odbc-connect-string-extras='' one-time-sql='' schema='gold' server='dbc-73de439e-e8cb.cloud.databricks.com' server-oauth='' username='mabasile@ucsd.edu' usesPrivateConnect='' v-auth-scope='' v-http-path='/sql/1.0/warehouses/51ee5b86eceb80be' v-oidc-discovery-endpoint='' v-query-tags=''>
+              <connection-customization class='databricks' enabled='false' version='18.1'>
+                <vendor name='databricks' />
+                <driver name='databricks' />
+                <customizations>
+                  <customization name='CAP_AUTH_DB_IMPERSONATE' value='no' />
+                  <customization name='CAP_AUTH_KERBEROS_IMPERSONATE' value='yes' />
+                  <customization name='CAP_AUTH_WORKLOAD_IDENTITY_FEDERATION' value='no' />
+                  <customization name='CAP_AUTH_WORKLOAD_IDENTITY_FEDERATION_IMPERSONATION' value='no' />
+                  <customization name='CAP_COLLECT_TABLE_STATISTICS' value='no' />
+                  <customization name='CAP_CONNECT_STORED_PROCEDURE' value='no' />
+                  <customization name='CAP_CREATE_TEMP_TABLES' value='no' />
+                  <customization name='CAP_DATASERVER_MAGIC_NUMBER' value='no' />
+                  <customization name='CAP_DEFERS_CONNECTION_VERIFICATION' value='no' />
+                  <customization name='CAP_DISABLE_EXTRACT_TABLE_INDEXING' value='no' />
+                  <customization name='CAP_EQUALITY_JOINS_ONLY' value='no' />
+                  <customization name='CAP_EQUIJOINS_ONLY' value='no' />
+                  <customization name='CAP_FAST_METADATA' value='no' />
+                  <customization name='CAP_FORCE_COUNT_FOR_NUMBEROFRECORDS' value='no' />
+                  <customization name='CAP_GREENPLUM_TRUST_METADATA_CONTAINSNULL' value='no' />
+                  <customization name='CAP_HIVE_FIX_METADATA_NAMES' value='no' />
+                  <customization name='CAP_INCLUDE_OTHER_CATALOG_NAME' value='no' />
+                  <customization name='CAP_INDEX_TEMP_TABLES' value='no' />
+                  <customization name='CAP_INSERT_TEMP_EXEC_STORED_PROCEDURE' value='no' />
+                  <customization name='CAP_JDBC_QUERY_USE_PREPARE_PARAMETER_MARKER' value='no' />
+                  <customization name='CAP_LOCAL_ALIASES_CASE_INSENSITIVE' value='no' />
+                  <customization name='CAP_METADATA_SHOW_OTHER_CATALOGS' value='no' />
+                  <customization name='CAP_OAUTH_FEDERATE_ACCCESS_TOKEN' value='no' />
+                  <customization name='CAP_OAUTH_FEDERATE_ID_TOKEN' value='no' />
+                  <customization name='CAP_OAUTH_VALIDATE_ALWAYS' value='no' />
+                  <customization name='CAP_ODBC_ALWAYS_THROW_CONNECT_ERRORS' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_DATETIME_AS_CHAR' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_DATE_AS_CHAR' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_MAX_STRING_BUFFERS' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_MEDIUM_STRING_BUFFERS' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_SIGNED' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_SMALL_STRING_BUFFERS' value='no' />
+                  <customization name='CAP_ODBC_BIND_SUPPRESS_INT64' value='no' />
+                  <customization name='CAP_ODBC_BIND_SUPPRESS_PREFERRED_TYPES' value='no' />
+                  <customization name='CAP_ODBC_BIND_SUPPRESS_WIDE_CHAR' value='no' />
+                  <customization name='CAP_ODBC_CURSOR_DYNAMIC' value='no' />
+                  <customization name='CAP_ODBC_CURSOR_FORWARD_ONLY' value='yes' />
+                  <customization name='CAP_ODBC_CURSOR_KEYSET_DRIVEN' value='no' />
+                  <customization name='CAP_ODBC_CURSOR_STATIC' value='no' />
+                  <customization name='CAP_ODBC_DRIVER_HIVE_ASSUME_LATEST' value='no' />
+                  <customization name='CAP_ODBC_ERROR_IGNORE_FALSE_ALARM' value='no' />
+                  <customization name='CAP_ODBC_FETCH_BUFFERS_RESIZABLE' value='no' />
+                  <customization name='CAP_ODBC_FETCH_BUFFERS_SIZE_MASSIVE' value='no' />
+                  <customization name='CAP_ODBC_FETCH_CONTINUE_ON_ERROR' value='no' />
+                  <customization name='CAP_ODBC_FETCH_FORCE_VERIFY_TRUNCATE_BY_CELLSTATUS' value='no' />
+                  <customization name='CAP_ODBC_FETCH_INT_TRUNCATION_AS_ERROR' value='yes' />
+                  <customization name='CAP_ODBC_FORCE_SINGLE_ROW_BINDING' value='no' />
+                  <customization name='CAP_ODBC_IMPORT_GETDATA_BUFFER_LARGE' value='no' />
+                  <customization name='CAP_ODBC_METADATA_STRING_LENGTH_UNKNOWN' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLCOLUMNS_API' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLFOREIGNKEYS_API' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLPRIMARYKEYS_API' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLSTATISTICS_API' value='yes' />
+                  <customization name='CAP_ODBC_QUERY_USE_PREPARE_PARAMETER_MARKER' value='no' />
+                  <customization name='CAP_ODBC_REBIND_SKIP_UNBIND' value='no' />
+                  <customization name='CAP_ODBC_SCHEMAS_OPTIONAL' value='no' />
+                  <customization name='CAP_ODBC_TRIM_VARCHAR_PADDING' value='no' />
+                  <customization name='CAP_ODBC_UNBIND_AUTO' value='no' />
+                  <customization name='CAP_ODBC_UNBIND_BATCH' value='no' />
+                  <customization name='CAP_ODBC_UNBIND_EACH' value='yes' />
+                  <customization name='CAP_ODBC_USE_NATIVE_PROTOCOL' value='yes' />
+                  <customization name='CAP_PADDED_SEMANTICS_NCHAR_NVARCHAR' value='no' />
+                  <customization name='CAP_PERSIST_SQL_RELATION_ON_LEAF_CONNECTION' value='no' />
+                  <customization name='CAP_QUERY_ALLOW_JOIN_REORDER' value='yes' />
+                  <customization name='CAP_QUERY_ALLOW_PARTIAL_AGGREGATION' value='yes' />
+                  <customization name='CAP_QUERY_ALWAYS_USE_AQ_CACHE' value='no' />
+                  <customization name='CAP_QUERY_AVOID_EXPRESSION_INLINING' value='no' />
+                  <customization name='CAP_QUERY_BLENDING_ALWAYS_USE_LOCAL_MAPPING_TABLES' value='no' />
+                  <customization name='CAP_QUERY_BLENDING_PREFER_LOCAL_MAPPING_TABLES' value='yes' />
+                  <customization name='CAP_QUERY_BLENDING_REMOTE_MAPPING_TABLES' value='yes' />
+                  <customization name='CAP_QUERY_BOOLEXPR_TO_INTEXPR' value='no' />
+                  <customization name='CAP_QUERY_BOOL_IDENTIFIER_TO_LOGICAL' value='no' />
+                  <customization name='CAP_QUERY_CAST_MONEY_AS_NUMERIC' value='no' />
+                  <customization name='CAP_QUERY_CONVERT_DATETIMES_TO_DATES' value='no' />
+                  <customization name='CAP_QUERY_EMPTY_DOMAIN_TOP' value='no' />
+                  <customization name='CAP_QUERY_FORCE_AGGREGATE_MEASURES' value='no' />
+                  <customization name='CAP_QUERY_GROUP_BY_ALIAS' value='yes' />
+                  <customization name='CAP_QUERY_GROUP_BY_DEGREE' value='yes' />
+                  <customization name='CAP_QUERY_HAVING_REQUIRES_GROUP_BY' value='yes' />
+                  <customization name='CAP_QUERY_HAVING_UNSUPPORTED' value='no' />
+                  <customization name='CAP_QUERY_IGNORE_HINT_CHECK_NOT_NULL' value='no' />
+                  <customization name='CAP_QUERY_IGNORE_HINT_MAKE_DOMAIN_PREDICATE' value='no' />
+                  <customization name='CAP_QUERY_INLINE_COMPLEX_GROUPBYS_IN_SELECTS' value='yes' />
+                  <customization name='CAP_QUERY_JOIN_ACROSS_SCHEMAS' value='yes' />
+                  <customization name='CAP_QUERY_JOIN_ASSUME_CONSTRAINED' value='no' />
+                  <customization name='CAP_QUERY_JOIN_PUSH_DOWN_CONDITION_EXPRESSIONS' value='no' />
+                  <customization name='CAP_QUERY_JOIN_REQUIRES_SCOPE' value='no' />
+                  <customization name='CAP_QUERY_JOIN_REQUIRES_SUBQUERY' value='no' />
+                  <customization name='CAP_QUERY_MINMAX_FORCE_GROUPBYS' value='no' />
+                  <customization name='CAP_QUERY_NULL_REQUIRES_CAST' value='yes' />
+                  <customization name='CAP_QUERY_OUTER_JOIN_CONDITION_NO_TRIVIAL' value='no' />
+                  <customization name='CAP_QUERY_RECOMPILE_FAILED_QUERY' value='no' />
+                  <customization name='CAP_QUERY_SELECT_ALIASES_SORTED' value='no' />
+                  <customization name='CAP_QUERY_SORT_BY' value='yes' />
+                  <customization name='CAP_QUERY_SORT_BY_DEGREE' value='no' />
+                  <customization name='CAP_QUERY_SUBQUERIES' value='yes' />
+                  <customization name='CAP_QUERY_SUBQUERIES_WITH_TOP' value='yes' />
+                  <customization name='CAP_QUERY_SUBQUERIES_WITH_TOP_ALTERNATIVE' value='no' />
+                  <customization name='CAP_QUERY_SUBQUERY_QUERY_CONTEXT' value='yes' />
+                  <customization name='CAP_QUERY_SUPPORTS_LODJOINS' value='yes' />
+                  <customization name='CAP_QUERY_SUPPORT_ANALYTIC_FUNCTIONS' value='yes' />
+                  <customization name='CAP_QUERY_SUPPORT_EMPTY_GROUPBY' value='no' />
+                  <customization name='CAP_QUERY_SUPPRESS_CHECK_DOMAIN_LITERALS_THRESHOLD' value='no' />
+                  <customization name='CAP_QUERY_SUPPRESS_NULL_CHECK_QUERIES' value='no' />
+                  <customization name='CAP_QUERY_TAGS_IN_SQL_TEXT' value='no' />
+                  <customization name='CAP_QUERY_TIME_REQUIRES_CAST' value='no' />
+                  <customization name='CAP_QUERY_TOPSTYLE_LIMIT' value='no' />
+                  <customization name='CAP_QUERY_TOPSTYLE_ROWNUM' value='no' />
+                  <customization name='CAP_QUERY_TOPSTYLE_TOP' value='no' />
+                  <customization name='CAP_QUERY_TOP_0_METADATA' value='yes' />
+                  <customization name='CAP_QUERY_TOP_N' value='yes' />
+                  <customization name='CAP_QUERY_USE_DOMAIN_EXCEPT_OPTIMIZATION' value='no' />
+                  <customization name='CAP_QUERY_USE_DOMAIN_RANGES_OPTIMIZATION' value='yes' />
+                  <customization name='CAP_QUERY_USE_DOMAIN_RANGES_OPTIMIZATION_STRINGS' value='no' />
+                  <customization name='CAP_QUERY_USE_QUERY_FUSION' value='yes' />
+                  <customization name='CAP_QUERY_USE_STRCMP_WITH_WHERE_EXISTS' value='no' />
+                  <customization name='CAP_QUERY_WHERE_FALSE_METADATA' value='no' />
+                  <customization name='CAP_RELDATEFILT_CASTTODATE' value='no' />
+                  <customization name='CAP_RENAME_TABLE_USE_LEAF_CONNECTION_DIALECT' value='no' />
+                  <customization name='CAP_SDK_SUPPORTS_PREP_WRITE_TO_DB' value='no' />
+                  <customization name='CAP_SELECT_INTO' value='no' />
+                  <customization name='CAP_SELECT_TOP_INTO' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_PREFER_TEMP_TABLE' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_REPAIR_TEMP_TABLE_STRINGS' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_TEMP_TABLE_FROM_BUFFER' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_TEMP_TABLE_FROM_NEW_PROTOCOL' value='no' />
+                  <customization name='CAP_SUPPORTS_EXTRACT' value='yes' />
+                  <customization name='CAP_SUPPORTS_METRICS_ONLY' value='no' />
+                  <customization name='CAP_SUPPRESS_CONNECTION_POOLING' value='yes' />
+                  <customization name='CAP_SUPPRESS_DISCOVERY_QUERIES' value='no' />
+                  <customization name='CAP_SUPPRESS_ENUMERATE_SCHEMAS_VIA_SQL' value='yes' />
+                  <customization name='CAP_SUPPRESS_ENUMERATE_TABLES_VIA_SQL' value='yes' />
+                  <customization name='CAP_SUPPRESS_GET_SERVER_TIME' value='yes' />
+                  <customization name='CAP_SUPPRESS_QUICK_FILTER_ACCELERATION_VIEWS' value='no' />
+                  <customization name='CAP_SUPPRESS_TEMP_TABLE_CHECKS' value='no' />
+                </customizations>
+              </connection-customization>
+            </connection>
+          </named-connection>
+        </named-connections>
+        <relation join='inner' type='join'>
+          <clause type='join'>
+            <expression op='='>
+              <expression op='[fact_trips].[trip_date]' />
+              <expression op='[dim_date].[trip_date]' />
+            </expression>
+          </clause>
+          <relation join='left' type='join'>
+            <clause type='join'>
+              <expression op='='>
+                <expression op='[fact_trips].[area]' />
+                <expression op='[dim_area].[area]' />
+              </expression>
+            </clause>
+            <relation connection='databricks.1r2c6mo02y6hnf148ju5s1jshaan' name='fact_trips' table='[group_04].[gold].[fact_trips]' type='table' />
+            <relation connection='databricks.1r2c6mo02y6hnf148ju5s1jshaan' name='dim_area' table='[group_04].[gold].[dim_area]' type='table' />
+          </relation>
+          <relation connection='databricks.1r2c6mo02y6hnf148ju5s1jshaan' name='dim_date' table='[group_04].[gold].[dim_date]' type='table' />
+        </relation>
+        <cols>
+          <map key='[area (dim_area)]' value='[dim_area].[area]' />
+          <map key='[area]' value='[fact_trips].[area]' />
+          <map key='[area_name]' value='[dim_area].[area_name]' />
+          <map key='[boundary_watch]' value='[dim_area].[boundary_watch]' />
+          <map key='[day_of_week]' value='[dim_date].[day_of_week]' />
+          <map key='[income_group]' value='[dim_area].[income_group]' />
+          <map key='[is_holiday_window]' value='[dim_date].[is_holiday_window]' />
+          <map key='[is_weekend]' value='[dim_date].[is_weekend]' />
+          <map key='[median_household_income]' value='[dim_area].[median_household_income]' />
+          <map key='[period]' value='[dim_date].[period]' />
+          <map key='[service]' value='[fact_trips].[service]' />
+          <map key='[shared_trips]' value='[fact_trips].[shared_trips]' />
+          <map key='[short_trips]' value='[fact_trips].[short_trips]' />
+          <map key='[snow_in]' value='[dim_date].[snow_in]' />
+          <map key='[temp_max_f]' value='[dim_date].[temp_max_f]' />
+          <map key='[total_extra]' value='[fact_trips].[total_extra]' />
+          <map key='[total_fare]' value='[fact_trips].[total_fare]' />
+          <map key='[total_miles]' value='[fact_trips].[total_miles]' />
+          <map key='[total_paid]' value='[fact_trips].[total_paid]' />
+          <map key='[total_population]' value='[dim_area].[total_population]' />
+          <map key='[total_seconds]' value='[fact_trips].[total_seconds]' />
+          <map key='[total_tip]' value='[fact_trips].[total_tip]' />
+          <map key='[total_tolls]' value='[fact_trips].[total_tolls]' />
+          <map key='[trip_date (dim_date)]' value='[dim_date].[trip_date]' />
+          <map key='[trip_date]' value='[fact_trips].[trip_date]' />
+          <map key='[trip_hour]' value='[fact_trips].[trip_hour]' />
+          <map key='[trips]' value='[fact_trips].[trips]' />
+          <map key='[winter]' value='[dim_date].[winter]' />
+          <map key='[zone_status]' value='[dim_area].[zone_status]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>area</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[area]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>area</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_LONG&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>trip_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[trip_date]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>trip_date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TYPE_DATE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_TYPE_DATE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>trip_hour</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[trip_hour]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>trip_hour</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_LONG&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>service</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[service]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>service</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>trips</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[trips]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>trips</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>short_trips</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[short_trips]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>short_trips</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>shared_trips</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[shared_trips]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>shared_trips</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_fare</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_fare]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>total_fare</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_paid</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_paid]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>total_paid</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_extra</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_extra]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>total_extra</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_miles</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_miles]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>total_miles</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_seconds</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_seconds]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>total_seconds</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_tip</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_tip]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>total_tip</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_tolls</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_tolls]</local-name>
+            <parent-name>[fact_trips]</parent-name>
+            <remote-alias>total_tolls</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>area</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[area (dim_area)]</local-name>
+            <parent-name>[dim_area]</parent-name>
+            <remote-alias>area</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_LONG&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>area_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[area_name]</local-name>
+            <parent-name>[dim_area]</parent-name>
+            <remote-alias>area_name</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>zone_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[zone_status]</local-name>
+            <parent-name>[dim_area]</parent-name>
+            <remote-alias>zone_status</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>boundary_watch</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[boundary_watch]</local-name>
+            <parent-name>[dim_area]</parent-name>
+            <remote-alias>boundary_watch</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_BIT&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>median_household_income</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_household_income]</local-name>
+            <parent-name>[dim_area]</parent-name>
+            <remote-alias>median_household_income</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_population]</local-name>
+            <parent-name>[dim_area]</parent-name>
+            <remote-alias>total_population</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>income_group</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[income_group]</local-name>
+            <parent-name>[dim_area]</parent-name>
+            <remote-alias>income_group</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_INTEGER&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_LONG&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>trip_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[trip_date (dim_date)]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>trip_date</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TYPE_DATE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_TYPE_DATE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>day_of_week</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[day_of_week]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>day_of_week</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_weekend</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_weekend]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>is_weekend</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_BIT&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>winter</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[winter]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>winter</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>period</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[period]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>period</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_holiday_window</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_holiday_window]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>is_holiday_window</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_BIT&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>temp_max_f</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[temp_max_f]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>temp_max_f</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>snow_in</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[snow_in]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>snow_in</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Avg Daily Trips' datatype='real' default-format='n#,##0;-#,##0' name='[Calculation_5441693032341504]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([trips]) / COUNTD([trip_date])' />
+      </column>
+      <column caption='Avg Fare' datatype='real' default-format='C1033%' name='[Calculation_5441693032611841]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([total_fare]) / SUM([trips])' />
+      </column>
+      <column caption='Avg Total Paid' datatype='real' default-format='C1033%' name='[Calculation_5441693032689666]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([total_paid]) / SUM([trips])' />
+      </column>
+      <column caption='Short Trip Share' datatype='real' default-format='p0.0%' name='[Calculation_5441693032796163]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([short_trips]) / SUM([trips])' />
+      </column>
+      <column caption='Shared Trip Share' datatype='real' default-format='p0.0%' name='[Calculation_5441693032898564]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([shared_trips]) / SUM([trips])' />
+      </column>
+      <column caption='Minutes per Mile' datatype='real' default-format='n#,##0.0;-#,##0.0' name='[Calculation_5441693032964101]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([total_seconds]) / 60 / SUM([total_miles])' />
+      </column>
+      <column caption='fact_trips' datatype='table' name='[__tableau_internal_object_id__].[fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996]' role='measure' type='quantitative' />
+      <column caption='Area (Dim Area)' datatype='integer' name='[area (dim_area)]' role='measure' type='quantitative' />
+      <column caption='Area' datatype='integer' name='[area]' role='measure' type='quantitative' />
+      <column caption='Area Name' datatype='string' name='[area_name]' role='dimension' type='nominal' />
+      <column caption='Boundary Watch' datatype='boolean' name='[boundary_watch]' role='dimension' type='nominal' />
+      <column caption='Day Of Week' datatype='string' name='[day_of_week]' role='dimension' type='nominal' />
+      <column caption='Income Group' datatype='integer' name='[income_group]' role='measure' type='quantitative' />
+      <column caption='Is Holiday Window' datatype='boolean' name='[is_holiday_window]' role='dimension' type='nominal' />
+      <column caption='Is Weekend' datatype='boolean' name='[is_weekend]' role='dimension' type='nominal' />
+      <column caption='Median Household Income' datatype='real' name='[median_household_income]' role='measure' type='quantitative' />
+      <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal' />
+      <column caption='Service' datatype='string' name='[service]' role='dimension' type='nominal' />
+      <column caption='Shared Trips' datatype='integer' name='[shared_trips]' role='measure' type='quantitative' />
+      <column caption='Short Trips' datatype='integer' name='[short_trips]' role='measure' type='quantitative' />
+      <column caption='Snow In' datatype='real' name='[snow_in]' role='measure' type='quantitative' />
+      <column caption='Temp Max F' datatype='real' name='[temp_max_f]' role='measure' type='quantitative' />
+      <column caption='Total Extra' datatype='real' name='[total_extra]' role='measure' type='quantitative' />
+      <column caption='Total Fare' datatype='real' name='[total_fare]' role='measure' type='quantitative' />
+      <column caption='Total Miles' datatype='real' name='[total_miles]' role='measure' type='quantitative' />
+      <column caption='Total Paid' datatype='real' name='[total_paid]' role='measure' type='quantitative' />
+      <column caption='Total Population' datatype='integer' name='[total_population]' role='measure' type='quantitative' />
+      <column caption='Total Seconds' datatype='real' name='[total_seconds]' role='measure' type='quantitative' />
+      <column caption='Total Tip' datatype='real' name='[total_tip]' role='measure' type='quantitative' />
+      <column caption='Total Tolls' datatype='real' name='[total_tolls]' role='measure' type='quantitative' />
+      <column caption='Trip Date (Dim Date)' datatype='date' name='[trip_date (dim_date)]' role='dimension' type='ordinal' />
+      <column caption='Trip Date' datatype='date' name='[trip_date]' role='dimension' type='ordinal' />
+      <column caption='Trip Hour' datatype='integer' name='[trip_hour]' role='measure' type='quantitative' />
+      <column caption='Trips' datatype='integer' name='[trips]' role='measure' type='quantitative' />
+      <column caption='Winter' datatype='string' name='[winter]' role='dimension' type='nominal' />
+      <column caption='Zone Status' datatype='string' name='[zone_status]' role='dimension' type='nominal' />
+      <column-instance column='[period]' derivation='None' name='[none:period:nk]' pivot='key' type='nominal' />
+      <column-instance column='[service]' derivation='None' name='[none:service:nk]' pivot='key' type='nominal' />
+      <column-instance column='[zone_status]' derivation='None' name='[none:zone_status:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:zone_status:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;new_zone&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;never_charged&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;old_downtown&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:period:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;after&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;before&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;transition&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:service:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;rideshare&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;taxi&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='fact_trips' id='fact_trips (group_04.gold.fact_trips)_B734C8B6A81048129A1D87D574336996'>
+            <properties context=''>
+              <relation join='inner' type='join'>
+                <clause type='join'>
+                  <expression op='='>
+                    <expression op='[fact_trips].[trip_date]' />
+                    <expression op='[dim_date].[trip_date]' />
+                  </expression>
+                </clause>
+                <relation join='left' type='join'>
+                  <clause type='join'>
+                    <expression op='='>
+                      <expression op='[fact_trips].[area]' />
+                      <expression op='[dim_area].[area]' />
+                    </expression>
+                  </clause>
+                  <relation connection='databricks.1r2c6mo02y6hnf148ju5s1jshaan' name='fact_trips' table='[group_04].[gold].[fact_trips]' type='table' />
+                  <relation connection='databricks.1r2c6mo02y6hnf148ju5s1jshaan' name='dim_area' table='[group_04].[gold].[dim_area]' type='table' />
+                </relation>
+                <relation connection='databricks.1r2c6mo02y6hnf148ju5s1jshaan' name='dim_date' table='[group_04].[gold].[dim_date]' type='table' />
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Gold – daily trend' inline='true' name='federated.04sq5on0rwmaf31cgch8v1s0wvx6' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dbc-73de439e-e8cb.cloud.databricks.com' name='databricks.0vynbyq11l8x8x1d5egtt0nky4jt'>
+            <connection authentication='oauth' authentication-type='' class='databricks' dbname='group_04' instanceurl='https://dbc-73de439e-e8cb.cloud.databricks.com/oidc' oauth-config-id='default' odbc-connect-string-extras='' one-time-sql='' schema='gold' server='dbc-73de439e-e8cb.cloud.databricks.com' server-oauth='' username='mabasile@ucsd.edu' usesPrivateConnect='' v-auth-scope='' v-http-path='/sql/1.0/warehouses/51ee5b86eceb80be' v-oidc-discovery-endpoint='' v-query-tags=''>
+              <connection-customization class='databricks' enabled='false' version='18.1'>
+                <vendor name='databricks' />
+                <driver name='databricks' />
+                <customizations>
+                  <customization name='CAP_AUTH_DB_IMPERSONATE' value='no' />
+                  <customization name='CAP_AUTH_KERBEROS_IMPERSONATE' value='yes' />
+                  <customization name='CAP_AUTH_WORKLOAD_IDENTITY_FEDERATION' value='no' />
+                  <customization name='CAP_AUTH_WORKLOAD_IDENTITY_FEDERATION_IMPERSONATION' value='no' />
+                  <customization name='CAP_COLLECT_TABLE_STATISTICS' value='no' />
+                  <customization name='CAP_CONNECT_STORED_PROCEDURE' value='no' />
+                  <customization name='CAP_CREATE_TEMP_TABLES' value='no' />
+                  <customization name='CAP_DATASERVER_MAGIC_NUMBER' value='no' />
+                  <customization name='CAP_DEFERS_CONNECTION_VERIFICATION' value='no' />
+                  <customization name='CAP_DISABLE_EXTRACT_TABLE_INDEXING' value='no' />
+                  <customization name='CAP_EQUALITY_JOINS_ONLY' value='no' />
+                  <customization name='CAP_EQUIJOINS_ONLY' value='no' />
+                  <customization name='CAP_FAST_METADATA' value='no' />
+                  <customization name='CAP_FORCE_COUNT_FOR_NUMBEROFRECORDS' value='no' />
+                  <customization name='CAP_GREENPLUM_TRUST_METADATA_CONTAINSNULL' value='no' />
+                  <customization name='CAP_HIVE_FIX_METADATA_NAMES' value='no' />
+                  <customization name='CAP_INCLUDE_OTHER_CATALOG_NAME' value='no' />
+                  <customization name='CAP_INDEX_TEMP_TABLES' value='no' />
+                  <customization name='CAP_INSERT_TEMP_EXEC_STORED_PROCEDURE' value='no' />
+                  <customization name='CAP_JDBC_QUERY_USE_PREPARE_PARAMETER_MARKER' value='no' />
+                  <customization name='CAP_LOCAL_ALIASES_CASE_INSENSITIVE' value='no' />
+                  <customization name='CAP_METADATA_SHOW_OTHER_CATALOGS' value='no' />
+                  <customization name='CAP_OAUTH_FEDERATE_ACCCESS_TOKEN' value='no' />
+                  <customization name='CAP_OAUTH_FEDERATE_ID_TOKEN' value='no' />
+                  <customization name='CAP_OAUTH_VALIDATE_ALWAYS' value='no' />
+                  <customization name='CAP_ODBC_ALWAYS_THROW_CONNECT_ERRORS' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_DATETIME_AS_CHAR' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_DATE_AS_CHAR' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_MAX_STRING_BUFFERS' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_MEDIUM_STRING_BUFFERS' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_SIGNED' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_SMALL_STRING_BUFFERS' value='no' />
+                  <customization name='CAP_ODBC_BIND_SUPPRESS_INT64' value='no' />
+                  <customization name='CAP_ODBC_BIND_SUPPRESS_PREFERRED_TYPES' value='no' />
+                  <customization name='CAP_ODBC_BIND_SUPPRESS_WIDE_CHAR' value='no' />
+                  <customization name='CAP_ODBC_CURSOR_DYNAMIC' value='no' />
+                  <customization name='CAP_ODBC_CURSOR_FORWARD_ONLY' value='yes' />
+                  <customization name='CAP_ODBC_CURSOR_KEYSET_DRIVEN' value='no' />
+                  <customization name='CAP_ODBC_CURSOR_STATIC' value='no' />
+                  <customization name='CAP_ODBC_DRIVER_HIVE_ASSUME_LATEST' value='no' />
+                  <customization name='CAP_ODBC_ERROR_IGNORE_FALSE_ALARM' value='no' />
+                  <customization name='CAP_ODBC_FETCH_BUFFERS_RESIZABLE' value='no' />
+                  <customization name='CAP_ODBC_FETCH_BUFFERS_SIZE_MASSIVE' value='no' />
+                  <customization name='CAP_ODBC_FETCH_CONTINUE_ON_ERROR' value='no' />
+                  <customization name='CAP_ODBC_FETCH_FORCE_VERIFY_TRUNCATE_BY_CELLSTATUS' value='no' />
+                  <customization name='CAP_ODBC_FETCH_INT_TRUNCATION_AS_ERROR' value='yes' />
+                  <customization name='CAP_ODBC_FORCE_SINGLE_ROW_BINDING' value='no' />
+                  <customization name='CAP_ODBC_IMPORT_GETDATA_BUFFER_LARGE' value='no' />
+                  <customization name='CAP_ODBC_METADATA_STRING_LENGTH_UNKNOWN' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLCOLUMNS_API' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLFOREIGNKEYS_API' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLPRIMARYKEYS_API' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLSTATISTICS_API' value='yes' />
+                  <customization name='CAP_ODBC_QUERY_USE_PREPARE_PARAMETER_MARKER' value='no' />
+                  <customization name='CAP_ODBC_REBIND_SKIP_UNBIND' value='no' />
+                  <customization name='CAP_ODBC_SCHEMAS_OPTIONAL' value='no' />
+                  <customization name='CAP_ODBC_TRIM_VARCHAR_PADDING' value='no' />
+                  <customization name='CAP_ODBC_UNBIND_AUTO' value='no' />
+                  <customization name='CAP_ODBC_UNBIND_BATCH' value='no' />
+                  <customization name='CAP_ODBC_UNBIND_EACH' value='yes' />
+                  <customization name='CAP_ODBC_USE_NATIVE_PROTOCOL' value='yes' />
+                  <customization name='CAP_PADDED_SEMANTICS_NCHAR_NVARCHAR' value='no' />
+                  <customization name='CAP_PERSIST_SQL_RELATION_ON_LEAF_CONNECTION' value='no' />
+                  <customization name='CAP_QUERY_ALLOW_JOIN_REORDER' value='yes' />
+                  <customization name='CAP_QUERY_ALLOW_PARTIAL_AGGREGATION' value='yes' />
+                  <customization name='CAP_QUERY_ALWAYS_USE_AQ_CACHE' value='no' />
+                  <customization name='CAP_QUERY_AVOID_EXPRESSION_INLINING' value='no' />
+                  <customization name='CAP_QUERY_BLENDING_ALWAYS_USE_LOCAL_MAPPING_TABLES' value='no' />
+                  <customization name='CAP_QUERY_BLENDING_PREFER_LOCAL_MAPPING_TABLES' value='yes' />
+                  <customization name='CAP_QUERY_BLENDING_REMOTE_MAPPING_TABLES' value='yes' />
+                  <customization name='CAP_QUERY_BOOLEXPR_TO_INTEXPR' value='no' />
+                  <customization name='CAP_QUERY_BOOL_IDENTIFIER_TO_LOGICAL' value='no' />
+                  <customization name='CAP_QUERY_CAST_MONEY_AS_NUMERIC' value='no' />
+                  <customization name='CAP_QUERY_CONVERT_DATETIMES_TO_DATES' value='no' />
+                  <customization name='CAP_QUERY_EMPTY_DOMAIN_TOP' value='no' />
+                  <customization name='CAP_QUERY_FORCE_AGGREGATE_MEASURES' value='no' />
+                  <customization name='CAP_QUERY_GROUP_BY_ALIAS' value='yes' />
+                  <customization name='CAP_QUERY_GROUP_BY_DEGREE' value='yes' />
+                  <customization name='CAP_QUERY_HAVING_REQUIRES_GROUP_BY' value='yes' />
+                  <customization name='CAP_QUERY_HAVING_UNSUPPORTED' value='no' />
+                  <customization name='CAP_QUERY_IGNORE_HINT_CHECK_NOT_NULL' value='no' />
+                  <customization name='CAP_QUERY_IGNORE_HINT_MAKE_DOMAIN_PREDICATE' value='no' />
+                  <customization name='CAP_QUERY_INLINE_COMPLEX_GROUPBYS_IN_SELECTS' value='yes' />
+                  <customization name='CAP_QUERY_JOIN_ACROSS_SCHEMAS' value='yes' />
+                  <customization name='CAP_QUERY_JOIN_ASSUME_CONSTRAINED' value='no' />
+                  <customization name='CAP_QUERY_JOIN_PUSH_DOWN_CONDITION_EXPRESSIONS' value='no' />
+                  <customization name='CAP_QUERY_JOIN_REQUIRES_SCOPE' value='no' />
+                  <customization name='CAP_QUERY_JOIN_REQUIRES_SUBQUERY' value='no' />
+                  <customization name='CAP_QUERY_MINMAX_FORCE_GROUPBYS' value='no' />
+                  <customization name='CAP_QUERY_NULL_REQUIRES_CAST' value='yes' />
+                  <customization name='CAP_QUERY_OUTER_JOIN_CONDITION_NO_TRIVIAL' value='no' />
+                  <customization name='CAP_QUERY_RECOMPILE_FAILED_QUERY' value='no' />
+                  <customization name='CAP_QUERY_SELECT_ALIASES_SORTED' value='no' />
+                  <customization name='CAP_QUERY_SORT_BY' value='yes' />
+                  <customization name='CAP_QUERY_SORT_BY_DEGREE' value='no' />
+                  <customization name='CAP_QUERY_SUBQUERIES' value='yes' />
+                  <customization name='CAP_QUERY_SUBQUERIES_WITH_TOP' value='yes' />
+                  <customization name='CAP_QUERY_SUBQUERIES_WITH_TOP_ALTERNATIVE' value='no' />
+                  <customization name='CAP_QUERY_SUBQUERY_QUERY_CONTEXT' value='yes' />
+                  <customization name='CAP_QUERY_SUPPORTS_LODJOINS' value='yes' />
+                  <customization name='CAP_QUERY_SUPPORT_ANALYTIC_FUNCTIONS' value='yes' />
+                  <customization name='CAP_QUERY_SUPPORT_EMPTY_GROUPBY' value='no' />
+                  <customization name='CAP_QUERY_SUPPRESS_CHECK_DOMAIN_LITERALS_THRESHOLD' value='no' />
+                  <customization name='CAP_QUERY_SUPPRESS_NULL_CHECK_QUERIES' value='no' />
+                  <customization name='CAP_QUERY_TAGS_IN_SQL_TEXT' value='no' />
+                  <customization name='CAP_QUERY_TIME_REQUIRES_CAST' value='no' />
+                  <customization name='CAP_QUERY_TOPSTYLE_LIMIT' value='no' />
+                  <customization name='CAP_QUERY_TOPSTYLE_ROWNUM' value='no' />
+                  <customization name='CAP_QUERY_TOPSTYLE_TOP' value='no' />
+                  <customization name='CAP_QUERY_TOP_0_METADATA' value='yes' />
+                  <customization name='CAP_QUERY_TOP_N' value='yes' />
+                  <customization name='CAP_QUERY_USE_DOMAIN_EXCEPT_OPTIMIZATION' value='no' />
+                  <customization name='CAP_QUERY_USE_DOMAIN_RANGES_OPTIMIZATION' value='yes' />
+                  <customization name='CAP_QUERY_USE_DOMAIN_RANGES_OPTIMIZATION_STRINGS' value='no' />
+                  <customization name='CAP_QUERY_USE_QUERY_FUSION' value='yes' />
+                  <customization name='CAP_QUERY_USE_STRCMP_WITH_WHERE_EXISTS' value='no' />
+                  <customization name='CAP_QUERY_WHERE_FALSE_METADATA' value='no' />
+                  <customization name='CAP_RELDATEFILT_CASTTODATE' value='no' />
+                  <customization name='CAP_RENAME_TABLE_USE_LEAF_CONNECTION_DIALECT' value='no' />
+                  <customization name='CAP_SDK_SUPPORTS_PREP_WRITE_TO_DB' value='no' />
+                  <customization name='CAP_SELECT_INTO' value='no' />
+                  <customization name='CAP_SELECT_TOP_INTO' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_PREFER_TEMP_TABLE' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_REPAIR_TEMP_TABLE_STRINGS' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_TEMP_TABLE_FROM_BUFFER' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_TEMP_TABLE_FROM_NEW_PROTOCOL' value='no' />
+                  <customization name='CAP_SUPPORTS_EXTRACT' value='yes' />
+                  <customization name='CAP_SUPPORTS_METRICS_ONLY' value='no' />
+                  <customization name='CAP_SUPPRESS_CONNECTION_POOLING' value='yes' />
+                  <customization name='CAP_SUPPRESS_DISCOVERY_QUERIES' value='no' />
+                  <customization name='CAP_SUPPRESS_ENUMERATE_SCHEMAS_VIA_SQL' value='yes' />
+                  <customization name='CAP_SUPPRESS_ENUMERATE_TABLES_VIA_SQL' value='yes' />
+                  <customization name='CAP_SUPPRESS_GET_SERVER_TIME' value='yes' />
+                  <customization name='CAP_SUPPRESS_QUICK_FILTER_ACCELERATION_VIEWS' value='no' />
+                  <customization name='CAP_SUPPRESS_TEMP_TABLE_CHECKS' value='no' />
+                </customizations>
+              </connection-customization>
+            </connection>
+          </named-connection>
+        </named-connections>
+        <relation join='inner' type='join'>
+          <clause type='join'>
+            <expression op='='>
+              <expression op='[daily_trend].[trip_date]' />
+              <expression op='[dim_date].[trip_date]' />
+            </expression>
+          </clause>
+          <relation connection='databricks.0vynbyq11l8x8x1d5egtt0nky4jt' name='daily_trend' table='[group_04].[gold].[daily_trend]' type='table' />
+          <relation connection='databricks.0vynbyq11l8x8x1d5egtt0nky4jt' name='dim_date' table='[group_04].[gold].[dim_date]' type='table' />
+        </relation>
+        <cols>
+          <map key='[day_of_week]' value='[dim_date].[day_of_week]' />
+          <map key='[is_holiday_window]' value='[dim_date].[is_holiday_window]' />
+          <map key='[is_weekend]' value='[dim_date].[is_weekend]' />
+          <map key='[period]' value='[dim_date].[period]' />
+          <map key='[service]' value='[daily_trend].[service]' />
+          <map key='[snow_in]' value='[dim_date].[snow_in]' />
+          <map key='[temp_max_f]' value='[dim_date].[temp_max_f]' />
+          <map key='[trend_indexed]' value='[daily_trend].[trend_indexed]' />
+          <map key='[trip_date (dim_date)]' value='[dim_date].[trip_date]' />
+          <map key='[trip_date]' value='[daily_trend].[trip_date]' />
+          <map key='[trips]' value='[daily_trend].[trips]' />
+          <map key='[winter]' value='[dim_date].[winter]' />
+          <map key='[zone_status]' value='[daily_trend].[zone_status]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>trip_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[trip_date]</local-name>
+            <parent-name>[daily_trend]</parent-name>
+            <remote-alias>trip_date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TYPE_DATE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_TYPE_DATE&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>zone_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[zone_status]</local-name>
+            <parent-name>[daily_trend]</parent-name>
+            <remote-alias>zone_status</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>service</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[service]</local-name>
+            <parent-name>[daily_trend]</parent-name>
+            <remote-alias>service</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>trips</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[trips]</local-name>
+            <parent-name>[daily_trend]</parent-name>
+            <remote-alias>trips</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>trend_indexed</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[trend_indexed]</local-name>
+            <parent-name>[daily_trend]</parent-name>
+            <remote-alias>trend_indexed</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>trip_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[trip_date (dim_date)]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>trip_date</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_TYPE_DATE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_TYPE_DATE&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>day_of_week</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[day_of_week]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>day_of_week</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_weekend</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_weekend]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>is_weekend</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_BIT&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>winter</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[winter]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>winter</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>period</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[period]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>period</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_holiday_window</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_holiday_window]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>is_holiday_window</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_BIT&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>temp_max_f</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[temp_max_f]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>temp_max_f</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>snow_in</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[snow_in]</local-name>
+            <parent-name>[dim_date]</parent-name>
+            <remote-alias>snow_in</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='daily_trend' datatype='table' name='[__tableau_internal_object_id__].[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]' role='measure' type='quantitative' />
+      <column caption='Day Of Week' datatype='string' name='[day_of_week]' role='dimension' type='nominal' />
+      <column caption='Is Holiday Window' datatype='boolean' name='[is_holiday_window]' role='dimension' type='nominal' />
+      <column caption='Is Weekend' datatype='boolean' name='[is_weekend]' role='dimension' type='nominal' />
+      <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal' />
+      <column caption='Service' datatype='string' name='[service]' role='dimension' type='nominal' />
+      <column caption='Snow In' datatype='real' name='[snow_in]' role='measure' type='quantitative' />
+      <column caption='Temp Max F' datatype='real' name='[temp_max_f]' role='measure' type='quantitative' />
+      <column caption='Trend Indexed' datatype='real' name='[trend_indexed]' role='measure' type='quantitative' />
+      <column caption='Trip Date (Dim Date)' datatype='date' name='[trip_date (dim_date)]' role='dimension' type='ordinal' />
+      <column caption='Trip Date' datatype='date' name='[trip_date]' role='dimension' type='ordinal' />
+      <column caption='Trips' datatype='integer' name='[trips]' role='measure' type='quantitative' />
+      <column caption='Winter' datatype='string' name='[winter]' role='dimension' type='nominal' />
+      <column caption='Zone Status' datatype='string' name='[zone_status]' role='dimension' type='nominal' />
+      <column-instance column='[period]' derivation='None' name='[none:period:nk]' pivot='key' type='nominal' />
+      <column-instance column='[service]' derivation='None' name='[none:service:nk]' pivot='key' type='nominal' />
+      <column-instance column='[zone_status]' derivation='None' name='[none:zone_status:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:zone_status:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;new_zone&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;never_charged&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:period:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;after&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;before&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;transition&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:service:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;rideshare&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;taxi&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='daily_trend' id='daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504'>
+            <properties context=''>
+              <relation join='inner' type='join'>
+                <clause type='join'>
+                  <expression op='='>
+                    <expression op='[daily_trend].[trip_date]' />
+                    <expression op='[dim_date].[trip_date]' />
+                  </expression>
+                </clause>
+                <relation connection='databricks.0vynbyq11l8x8x1d5egtt0nky4jt' name='daily_trend' table='[group_04].[gold].[daily_trend]' type='table' />
+                <relation connection='databricks.0vynbyq11l8x8x1d5egtt0nky4jt' name='dim_date' table='[group_04].[gold].[dim_date]' type='table' />
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Gold – did 2x2' inline='true' name='federated.00a9cde0pq9pfk15dsn4r1r1fuli' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dbc-73de439e-e8cb.cloud.databricks.com' name='databricks.0hnkvkg0onohsl15lowj80t8nn0s'>
+            <connection authentication='oauth' authentication-type='' class='databricks' dbname='group_04' instanceurl='https://dbc-73de439e-e8cb.cloud.databricks.com/oidc' oauth-config-id='default' odbc-connect-string-extras='' one-time-sql='' schema='gold' server='dbc-73de439e-e8cb.cloud.databricks.com' server-oauth='' username='mabasile@ucsd.edu' usesPrivateConnect='' v-auth-scope='' v-http-path='/sql/1.0/warehouses/51ee5b86eceb80be' v-oidc-discovery-endpoint='' v-query-tags=''>
+              <connection-customization class='databricks' enabled='false' version='18.1'>
+                <vendor name='databricks' />
+                <driver name='databricks' />
+                <customizations>
+                  <customization name='CAP_AUTH_DB_IMPERSONATE' value='no' />
+                  <customization name='CAP_AUTH_KERBEROS_IMPERSONATE' value='yes' />
+                  <customization name='CAP_AUTH_WORKLOAD_IDENTITY_FEDERATION' value='no' />
+                  <customization name='CAP_AUTH_WORKLOAD_IDENTITY_FEDERATION_IMPERSONATION' value='no' />
+                  <customization name='CAP_COLLECT_TABLE_STATISTICS' value='no' />
+                  <customization name='CAP_CONNECT_STORED_PROCEDURE' value='no' />
+                  <customization name='CAP_CREATE_TEMP_TABLES' value='no' />
+                  <customization name='CAP_DATASERVER_MAGIC_NUMBER' value='no' />
+                  <customization name='CAP_DEFERS_CONNECTION_VERIFICATION' value='no' />
+                  <customization name='CAP_DISABLE_EXTRACT_TABLE_INDEXING' value='no' />
+                  <customization name='CAP_EQUALITY_JOINS_ONLY' value='no' />
+                  <customization name='CAP_EQUIJOINS_ONLY' value='no' />
+                  <customization name='CAP_FAST_METADATA' value='no' />
+                  <customization name='CAP_FORCE_COUNT_FOR_NUMBEROFRECORDS' value='no' />
+                  <customization name='CAP_GREENPLUM_TRUST_METADATA_CONTAINSNULL' value='no' />
+                  <customization name='CAP_HIVE_FIX_METADATA_NAMES' value='no' />
+                  <customization name='CAP_INCLUDE_OTHER_CATALOG_NAME' value='no' />
+                  <customization name='CAP_INDEX_TEMP_TABLES' value='no' />
+                  <customization name='CAP_INSERT_TEMP_EXEC_STORED_PROCEDURE' value='no' />
+                  <customization name='CAP_JDBC_QUERY_USE_PREPARE_PARAMETER_MARKER' value='no' />
+                  <customization name='CAP_LOCAL_ALIASES_CASE_INSENSITIVE' value='no' />
+                  <customization name='CAP_METADATA_SHOW_OTHER_CATALOGS' value='no' />
+                  <customization name='CAP_OAUTH_FEDERATE_ACCCESS_TOKEN' value='no' />
+                  <customization name='CAP_OAUTH_FEDERATE_ID_TOKEN' value='no' />
+                  <customization name='CAP_OAUTH_VALIDATE_ALWAYS' value='no' />
+                  <customization name='CAP_ODBC_ALWAYS_THROW_CONNECT_ERRORS' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_DATETIME_AS_CHAR' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_DATE_AS_CHAR' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_MAX_STRING_BUFFERS' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_MEDIUM_STRING_BUFFERS' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_SIGNED' value='no' />
+                  <customization name='CAP_ODBC_BIND_FORCE_SMALL_STRING_BUFFERS' value='no' />
+                  <customization name='CAP_ODBC_BIND_SUPPRESS_INT64' value='no' />
+                  <customization name='CAP_ODBC_BIND_SUPPRESS_PREFERRED_TYPES' value='no' />
+                  <customization name='CAP_ODBC_BIND_SUPPRESS_WIDE_CHAR' value='no' />
+                  <customization name='CAP_ODBC_CURSOR_DYNAMIC' value='no' />
+                  <customization name='CAP_ODBC_CURSOR_FORWARD_ONLY' value='yes' />
+                  <customization name='CAP_ODBC_CURSOR_KEYSET_DRIVEN' value='no' />
+                  <customization name='CAP_ODBC_CURSOR_STATIC' value='no' />
+                  <customization name='CAP_ODBC_DRIVER_HIVE_ASSUME_LATEST' value='no' />
+                  <customization name='CAP_ODBC_ERROR_IGNORE_FALSE_ALARM' value='no' />
+                  <customization name='CAP_ODBC_FETCH_BUFFERS_RESIZABLE' value='no' />
+                  <customization name='CAP_ODBC_FETCH_BUFFERS_SIZE_MASSIVE' value='no' />
+                  <customization name='CAP_ODBC_FETCH_CONTINUE_ON_ERROR' value='no' />
+                  <customization name='CAP_ODBC_FETCH_FORCE_VERIFY_TRUNCATE_BY_CELLSTATUS' value='no' />
+                  <customization name='CAP_ODBC_FETCH_INT_TRUNCATION_AS_ERROR' value='yes' />
+                  <customization name='CAP_ODBC_FORCE_SINGLE_ROW_BINDING' value='no' />
+                  <customization name='CAP_ODBC_IMPORT_GETDATA_BUFFER_LARGE' value='no' />
+                  <customization name='CAP_ODBC_METADATA_STRING_LENGTH_UNKNOWN' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLCOLUMNS_API' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLFOREIGNKEYS_API' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLPRIMARYKEYS_API' value='no' />
+                  <customization name='CAP_ODBC_METADATA_SUPPRESS_SQLSTATISTICS_API' value='yes' />
+                  <customization name='CAP_ODBC_QUERY_USE_PREPARE_PARAMETER_MARKER' value='no' />
+                  <customization name='CAP_ODBC_REBIND_SKIP_UNBIND' value='no' />
+                  <customization name='CAP_ODBC_SCHEMAS_OPTIONAL' value='no' />
+                  <customization name='CAP_ODBC_TRIM_VARCHAR_PADDING' value='no' />
+                  <customization name='CAP_ODBC_UNBIND_AUTO' value='no' />
+                  <customization name='CAP_ODBC_UNBIND_BATCH' value='no' />
+                  <customization name='CAP_ODBC_UNBIND_EACH' value='yes' />
+                  <customization name='CAP_ODBC_USE_NATIVE_PROTOCOL' value='yes' />
+                  <customization name='CAP_PADDED_SEMANTICS_NCHAR_NVARCHAR' value='no' />
+                  <customization name='CAP_PERSIST_SQL_RELATION_ON_LEAF_CONNECTION' value='no' />
+                  <customization name='CAP_QUERY_ALLOW_JOIN_REORDER' value='yes' />
+                  <customization name='CAP_QUERY_ALLOW_PARTIAL_AGGREGATION' value='yes' />
+                  <customization name='CAP_QUERY_ALWAYS_USE_AQ_CACHE' value='no' />
+                  <customization name='CAP_QUERY_AVOID_EXPRESSION_INLINING' value='no' />
+                  <customization name='CAP_QUERY_BLENDING_ALWAYS_USE_LOCAL_MAPPING_TABLES' value='no' />
+                  <customization name='CAP_QUERY_BLENDING_PREFER_LOCAL_MAPPING_TABLES' value='yes' />
+                  <customization name='CAP_QUERY_BLENDING_REMOTE_MAPPING_TABLES' value='yes' />
+                  <customization name='CAP_QUERY_BOOLEXPR_TO_INTEXPR' value='no' />
+                  <customization name='CAP_QUERY_BOOL_IDENTIFIER_TO_LOGICAL' value='no' />
+                  <customization name='CAP_QUERY_CAST_MONEY_AS_NUMERIC' value='no' />
+                  <customization name='CAP_QUERY_CONVERT_DATETIMES_TO_DATES' value='no' />
+                  <customization name='CAP_QUERY_EMPTY_DOMAIN_TOP' value='no' />
+                  <customization name='CAP_QUERY_FORCE_AGGREGATE_MEASURES' value='no' />
+                  <customization name='CAP_QUERY_GROUP_BY_ALIAS' value='yes' />
+                  <customization name='CAP_QUERY_GROUP_BY_DEGREE' value='yes' />
+                  <customization name='CAP_QUERY_HAVING_REQUIRES_GROUP_BY' value='yes' />
+                  <customization name='CAP_QUERY_HAVING_UNSUPPORTED' value='no' />
+                  <customization name='CAP_QUERY_IGNORE_HINT_CHECK_NOT_NULL' value='no' />
+                  <customization name='CAP_QUERY_IGNORE_HINT_MAKE_DOMAIN_PREDICATE' value='no' />
+                  <customization name='CAP_QUERY_INLINE_COMPLEX_GROUPBYS_IN_SELECTS' value='yes' />
+                  <customization name='CAP_QUERY_JOIN_ACROSS_SCHEMAS' value='yes' />
+                  <customization name='CAP_QUERY_JOIN_ASSUME_CONSTRAINED' value='no' />
+                  <customization name='CAP_QUERY_JOIN_PUSH_DOWN_CONDITION_EXPRESSIONS' value='no' />
+                  <customization name='CAP_QUERY_JOIN_REQUIRES_SCOPE' value='no' />
+                  <customization name='CAP_QUERY_JOIN_REQUIRES_SUBQUERY' value='no' />
+                  <customization name='CAP_QUERY_MINMAX_FORCE_GROUPBYS' value='no' />
+                  <customization name='CAP_QUERY_NULL_REQUIRES_CAST' value='yes' />
+                  <customization name='CAP_QUERY_OUTER_JOIN_CONDITION_NO_TRIVIAL' value='no' />
+                  <customization name='CAP_QUERY_RECOMPILE_FAILED_QUERY' value='no' />
+                  <customization name='CAP_QUERY_SELECT_ALIASES_SORTED' value='no' />
+                  <customization name='CAP_QUERY_SORT_BY' value='yes' />
+                  <customization name='CAP_QUERY_SORT_BY_DEGREE' value='no' />
+                  <customization name='CAP_QUERY_SUBQUERIES' value='yes' />
+                  <customization name='CAP_QUERY_SUBQUERIES_WITH_TOP' value='yes' />
+                  <customization name='CAP_QUERY_SUBQUERIES_WITH_TOP_ALTERNATIVE' value='no' />
+                  <customization name='CAP_QUERY_SUBQUERY_QUERY_CONTEXT' value='yes' />
+                  <customization name='CAP_QUERY_SUPPORTS_LODJOINS' value='yes' />
+                  <customization name='CAP_QUERY_SUPPORT_ANALYTIC_FUNCTIONS' value='yes' />
+                  <customization name='CAP_QUERY_SUPPORT_EMPTY_GROUPBY' value='no' />
+                  <customization name='CAP_QUERY_SUPPRESS_CHECK_DOMAIN_LITERALS_THRESHOLD' value='no' />
+                  <customization name='CAP_QUERY_SUPPRESS_NULL_CHECK_QUERIES' value='no' />
+                  <customization name='CAP_QUERY_TAGS_IN_SQL_TEXT' value='no' />
+                  <customization name='CAP_QUERY_TIME_REQUIRES_CAST' value='no' />
+                  <customization name='CAP_QUERY_TOPSTYLE_LIMIT' value='no' />
+                  <customization name='CAP_QUERY_TOPSTYLE_ROWNUM' value='no' />
+                  <customization name='CAP_QUERY_TOPSTYLE_TOP' value='no' />
+                  <customization name='CAP_QUERY_TOP_0_METADATA' value='yes' />
+                  <customization name='CAP_QUERY_TOP_N' value='yes' />
+                  <customization name='CAP_QUERY_USE_DOMAIN_EXCEPT_OPTIMIZATION' value='no' />
+                  <customization name='CAP_QUERY_USE_DOMAIN_RANGES_OPTIMIZATION' value='yes' />
+                  <customization name='CAP_QUERY_USE_DOMAIN_RANGES_OPTIMIZATION_STRINGS' value='no' />
+                  <customization name='CAP_QUERY_USE_QUERY_FUSION' value='yes' />
+                  <customization name='CAP_QUERY_USE_STRCMP_WITH_WHERE_EXISTS' value='no' />
+                  <customization name='CAP_QUERY_WHERE_FALSE_METADATA' value='no' />
+                  <customization name='CAP_RELDATEFILT_CASTTODATE' value='no' />
+                  <customization name='CAP_RENAME_TABLE_USE_LEAF_CONNECTION_DIALECT' value='no' />
+                  <customization name='CAP_SDK_SUPPORTS_PREP_WRITE_TO_DB' value='no' />
+                  <customization name='CAP_SELECT_INTO' value='no' />
+                  <customization name='CAP_SELECT_TOP_INTO' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_PREFER_TEMP_TABLE' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_REPAIR_TEMP_TABLE_STRINGS' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_TEMP_TABLE_FROM_BUFFER' value='no' />
+                  <customization name='CAP_STORED_PROCEDURE_TEMP_TABLE_FROM_NEW_PROTOCOL' value='no' />
+                  <customization name='CAP_SUPPORTS_EXTRACT' value='yes' />
+                  <customization name='CAP_SUPPORTS_METRICS_ONLY' value='no' />
+                  <customization name='CAP_SUPPRESS_CONNECTION_POOLING' value='yes' />
+                  <customization name='CAP_SUPPRESS_DISCOVERY_QUERIES' value='no' />
+                  <customization name='CAP_SUPPRESS_ENUMERATE_SCHEMAS_VIA_SQL' value='yes' />
+                  <customization name='CAP_SUPPRESS_ENUMERATE_TABLES_VIA_SQL' value='yes' />
+                  <customization name='CAP_SUPPRESS_GET_SERVER_TIME' value='yes' />
+                  <customization name='CAP_SUPPRESS_QUICK_FILTER_ACCELERATION_VIEWS' value='no' />
+                  <customization name='CAP_SUPPRESS_TEMP_TABLE_CHECKS' value='no' />
+                </customizations>
+              </connection-customization>
+            </connection>
+          </named-connection>
+        </named-connections>
+        <relation connection='databricks.0hnkvkg0onohsl15lowj80t8nn0s' name='did_2x2' table='[group_04].[gold].[did_2x2]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>zone_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[zone_status]</local-name>
+            <parent-name>[did_2x2]</parent-name>
+            <remote-alias>zone_status</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[did_2x2 (group_04.gold.did_2x2)_1B7DE0AFA9544F99B84E977C2282723A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>period</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[period]</local-name>
+            <parent-name>[did_2x2]</parent-name>
+            <remote-alias>period</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>255</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_VARCHAR&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_CHAR&quot;</attribute>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[did_2x2 (group_04.gold.did_2x2)_1B7DE0AFA9544F99B84E977C2282723A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>days</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[days]</local-name>
+            <parent-name>[did_2x2]</parent-name>
+            <remote-alias>days</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[did_2x2 (group_04.gold.did_2x2)_1B7DE0AFA9544F99B84E977C2282723A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>trips</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[trips]</local-name>
+            <parent-name>[did_2x2]</parent-name>
+            <remote-alias>trips</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_BIGINT&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_SBIGINT&quot;</attribute>
+            </attributes>
+            <object-id>[did_2x2 (group_04.gold.did_2x2)_1B7DE0AFA9544F99B84E977C2282723A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_daily_trips</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_daily_trips]</local-name>
+            <parent-name>[did_2x2]</parent-name>
+            <remote-alias>avg_daily_trips</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[did_2x2 (group_04.gold.did_2x2)_1B7DE0AFA9544F99B84E977C2282723A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>change_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[change_pct]</local-name>
+            <parent-name>[did_2x2]</parent-name>
+            <remote-alias>change_pct</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[did_2x2 (group_04.gold.did_2x2)_1B7DE0AFA9544F99B84E977C2282723A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>did_pct_points</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[did_pct_points]</local-name>
+            <parent-name>[did_2x2]</parent-name>
+            <remote-alias>did_pct_points</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>4</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;SQL_DOUBLE&quot;</attribute>
+              <attribute datatype='string' name='DebugWireType'>&quot;SQL_C_DOUBLE&quot;</attribute>
+            </attributes>
+            <object-id>[did_2x2 (group_04.gold.did_2x2)_1B7DE0AFA9544F99B84E977C2282723A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='did_2x2' datatype='table' name='[__tableau_internal_object_id__].[did_2x2 (group_04.gold.did_2x2)_1B7DE0AFA9544F99B84E977C2282723A]' role='measure' type='quantitative' />
+      <column caption='Avg Daily Trips' datatype='real' name='[avg_daily_trips]' role='measure' type='quantitative' />
+      <column caption='Change Pct' datatype='real' name='[change_pct]' role='measure' type='quantitative' />
+      <column caption='Days' datatype='integer' name='[days]' role='measure' type='quantitative' />
+      <column caption='Did Pct Points' datatype='real' name='[did_pct_points]' role='measure' type='quantitative' />
+      <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal' />
+      <column caption='Trips' datatype='integer' name='[trips]' role='measure' type='quantitative' />
+      <column caption='Zone Status' datatype='string' name='[zone_status]' role='dimension' type='nominal' />
+      <column-instance column='[period]' derivation='None' name='[none:period:nk]' pivot='key' type='nominal' />
+      <column-instance column='[zone_status]' derivation='None' name='[none:zone_status:nk]' pivot='key' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:period:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;after&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;before&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:zone_status:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;new_zone&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;never_charged&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='did_2x2' id='did_2x2 (group_04.gold.did_2x2)_1B7DE0AFA9544F99B84E977C2282723A'>
+            <properties context=''>
+              <relation connection='databricks.0hnkvkg0onohsl15lowj80t8nn0s' name='did_2x2' table='[group_04].[gold].[did_2x2]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='00_Check totals'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Gold – star schema' name='federated.0tyvh6k0ejmz3a1aw0aq50yjzxis' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0tyvh6k0ejmz3a1aw0aq50yjzxis'>
+            <column-instance column='[service]' derivation='None' name='[none:service:nk]' pivot='key' type='nominal' />
+            <column-instance column='[winter]' derivation='None' name='[none:winter:nk]' pivot='key' type='nominal' />
+            <column caption='Service' datatype='string' name='[service]' role='dimension' type='nominal' />
+            <column-instance column='[trips]' derivation='Sum' name='[sum:trips:qk]' pivot='key' type='quantitative' />
+            <column caption='Trips' datatype='integer' name='[trips]' role='measure' type='quantitative' />
+            <column caption='Winter' datatype='string' name='[winter]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0tyvh6k0ejmz3a1aw0aq50yjzxis].[sum:trips:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0tyvh6k0ejmz3a1aw0aq50yjzxis].[none:winter:nk] / [federated.0tyvh6k0ejmz3a1aw0aq50yjzxis].[none:service:nk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{B3D7098A-49A3-4463-945D-0E2D9F2C4CC8}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='72'>
+    <window class='worksheet' maximized='true' name='00_Check totals'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0tyvh6k0ejmz3a1aw0aq50yjzxis].[none:service:nk]</field>
+            <field>[federated.0tyvh6k0ejmz3a1aw0aq50yjzxis].[none:winter:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{D66433CB-0C99-4526-AC2F-6A55235C7978}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='208' name='00_Check totals' width='384'>
+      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
+      F+8Z4xxMqCIAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
