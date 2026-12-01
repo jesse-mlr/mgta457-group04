@@ -1,1 +1,0 @@
-/* silver table creation */
