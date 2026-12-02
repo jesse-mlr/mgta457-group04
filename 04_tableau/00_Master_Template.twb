@@ -1008,7 +1008,7 @@
           <map key='[service]' value='[daily_trend].[service]' />
           <map key='[snow_in]' value='[dim_date].[snow_in]' />
           <map key='[temp_max_f]' value='[dim_date].[temp_max_f]' />
-          <map key='[trend_indexed]' value='[daily_trend].[trend_indexed]' />
+          <map key='[index_vs_before]' value='[daily_trend].[index_vs_before]' />
           <map key='[trip_date (dim_date)]' value='[dim_date].[trip_date]' />
           <map key='[trip_date]' value='[daily_trend].[trip_date]' />
           <map key='[trips]' value='[daily_trend].[trips]' />
@@ -1088,11 +1088,11 @@
             <object-id>[daily_trend (group_04.gold.daily_trend)_C55CFCE386814355A9B51EEB010E3504]</object-id>
           </metadata-record>
           <metadata-record class='column'>
-            <remote-name>trend_indexed</remote-name>
+            <remote-name>index_vs_before</remote-name>
             <remote-type>5</remote-type>
-            <local-name>[trend_indexed]</local-name>
+            <local-name>[index_vs_before]</local-name>
             <parent-name>[daily_trend]</parent-name>
-            <remote-alias>trend_indexed</remote-alias>
+            <remote-alias>index_vs_before</remote-alias>
             <ordinal>5</ordinal>
             <local-type>real</local-type>
             <aggregation>Sum</aggregation>
@@ -1254,7 +1254,7 @@
       <column caption='Service' datatype='string' name='[service]' role='dimension' type='nominal' />
       <column caption='Snow In' datatype='real' name='[snow_in]' role='measure' type='quantitative' />
       <column caption='Temp Max F' datatype='real' name='[temp_max_f]' role='measure' type='quantitative' />
-      <column caption='Trend Indexed' datatype='real' name='[trend_indexed]' role='measure' type='quantitative' />
+      <column caption='Index vs Before' datatype='real' name='[index_vs_before]' role='measure' type='quantitative' />
       <column caption='Trip Date (Dim Date)' datatype='date' name='[trip_date (dim_date)]' role='dimension' type='ordinal' />
       <column caption='Trip Date' datatype='date' name='[trip_date]' role='dimension' type='ordinal' />
       <column caption='Trips' datatype='integer' name='[trips]' role='measure' type='quantitative' />
@@ -1272,6 +1272,9 @@
             </map>
             <map to='#79706e'>
               <bucket>&quot;never_charged&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;old_downtown&quot;</bucket>
             </map>
           </encoding>
           <encoding attr='color' field='[none:period:nk]' type='palette'>
