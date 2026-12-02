@@ -749,8 +749,19 @@
       <column caption='Is Holiday Window' datatype='boolean' name='[is_holiday_window]' role='dimension' type='nominal' />
       <column caption='Is Weekend' datatype='boolean' name='[is_weekend]' role='dimension' type='nominal' />
       <column caption='Median Household Income' datatype='real' name='[median_household_income]' role='measure' type='quantitative' />
-      <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal' />
-      <column caption='Service' datatype='string' name='[service]' role='dimension' type='nominal' />
+      <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;before&quot;' value='Before' />
+          <alias key='&quot;transition&quot;' value='Transition' />
+          <alias key='&quot;after&quot;' value='After' />
+        </aliases>
+      </column>
+      <column caption='Service' datatype='string' name='[service]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;rideshare&quot;' value='Rideshare' />
+          <alias key='&quot;taxi&quot;' value='Taxi' />
+        </aliases>
+      </column>
       <column caption='Shared Trips' datatype='integer' name='[shared_trips]' role='measure' type='quantitative' />
       <column caption='Short Trips' datatype='integer' name='[short_trips]' role='measure' type='quantitative' />
       <column caption='Snow In' datatype='real' name='[snow_in]' role='measure' type='quantitative' />
@@ -768,7 +779,13 @@
       <column caption='Trip Hour' datatype='integer' name='[trip_hour]' role='measure' type='quantitative' />
       <column caption='Trips' datatype='integer' name='[trips]' role='measure' type='quantitative' />
       <column caption='Winter' datatype='string' name='[winter]' role='dimension' type='nominal' />
-      <column caption='Zone Status' datatype='string' name='[zone_status]' role='dimension' type='nominal' />
+      <column caption='Zone Status' datatype='string' name='[zone_status]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;new_zone&quot;' value='New fee zone' />
+          <alias key='&quot;never_charged&quot;' value='Never charged' />
+          <alias key='&quot;old_downtown&quot;' value='Downtown' />
+        </aliases>
+      </column>
       <column-instance column='[period]' derivation='None' name='[none:period:nk]' pivot='key' type='nominal' />
       <column-instance column='[service]' derivation='None' name='[none:service:nk]' pivot='key' type='nominal' />
       <column-instance column='[zone_status]' derivation='None' name='[none:zone_status:nk]' pivot='key' type='nominal' />
@@ -776,35 +793,35 @@
       <style>
         <style-rule element='mark'>
           <encoding attr='color' field='[none:zone_status:nk]' type='palette'>
-            <map to='#4e79a7'>
+            <map to='#f47230'>
               <bucket>&quot;new_zone&quot;</bucket>
             </map>
-            <map to='#79706e'>
+            <map to='#257de0'>
               <bucket>&quot;never_charged&quot;</bucket>
             </map>
-            <map to='#bab0ac'>
-              <bucket>%null%</bucket>
-            </map>
-            <map to='#ffbe7d'>
+            <map to='#00b894'>
               <bucket>&quot;old_downtown&quot;</bucket>
+            </map>
+            <map to='#e9edf0'>
+              <bucket>%null%</bucket>
             </map>
           </encoding>
           <encoding attr='color' field='[none:period:nk]' type='palette'>
-            <map to='#4e79a7'>
-              <bucket>&quot;after&quot;</bucket>
-            </map>
-            <map to='#a0cbe8'>
+            <map to='#a7b4bf'>
               <bucket>&quot;before&quot;</bucket>
             </map>
-            <map to='#bab0ac'>
+            <map to='#e9edf0'>
               <bucket>&quot;transition&quot;</bucket>
+            </map>
+            <map to='#33424e'>
+              <bucket>&quot;after&quot;</bucket>
             </map>
           </encoding>
           <encoding attr='color' field='[none:service:nk]' type='palette'>
-            <map to='#4e79a7'>
+            <map to='#6a4ce2'>
               <bucket>&quot;rideshare&quot;</bucket>
             </map>
-            <map to='#79706e'>
+            <map to='#f2a600'>
               <bucket>&quot;taxi&quot;</bucket>
             </map>
           </encoding>
@@ -1250,8 +1267,19 @@
       <column caption='Day Of Week' datatype='string' name='[day_of_week]' role='dimension' type='nominal' />
       <column caption='Is Holiday Window' datatype='boolean' name='[is_holiday_window]' role='dimension' type='nominal' />
       <column caption='Is Weekend' datatype='boolean' name='[is_weekend]' role='dimension' type='nominal' />
-      <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal' />
-      <column caption='Service' datatype='string' name='[service]' role='dimension' type='nominal' />
+      <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;before&quot;' value='Before' />
+          <alias key='&quot;transition&quot;' value='Transition' />
+          <alias key='&quot;after&quot;' value='After' />
+        </aliases>
+      </column>
+      <column caption='Service' datatype='string' name='[service]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;rideshare&quot;' value='Rideshare' />
+          <alias key='&quot;taxi&quot;' value='Taxi' />
+        </aliases>
+      </column>
       <column caption='Snow In' datatype='real' name='[snow_in]' role='measure' type='quantitative' />
       <column caption='Temp Max F' datatype='real' name='[temp_max_f]' role='measure' type='quantitative' />
       <column caption='Index vs Before' datatype='real' name='[index_vs_before]' role='measure' type='quantitative' />
@@ -1259,7 +1287,13 @@
       <column caption='Trip Date' datatype='date' name='[trip_date]' role='dimension' type='ordinal' />
       <column caption='Trips' datatype='integer' name='[trips]' role='measure' type='quantitative' />
       <column caption='Winter' datatype='string' name='[winter]' role='dimension' type='nominal' />
-      <column caption='Zone Status' datatype='string' name='[zone_status]' role='dimension' type='nominal' />
+      <column caption='Zone Status' datatype='string' name='[zone_status]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;new_zone&quot;' value='New fee zone' />
+          <alias key='&quot;never_charged&quot;' value='Never charged' />
+          <alias key='&quot;old_downtown&quot;' value='Downtown' />
+        </aliases>
+      </column>
       <column-instance column='[period]' derivation='None' name='[none:period:nk]' pivot='key' type='nominal' />
       <column-instance column='[service]' derivation='None' name='[none:service:nk]' pivot='key' type='nominal' />
       <column-instance column='[zone_status]' derivation='None' name='[none:zone_status:nk]' pivot='key' type='nominal' />
@@ -1267,32 +1301,35 @@
       <style>
         <style-rule element='mark'>
           <encoding attr='color' field='[none:zone_status:nk]' type='palette'>
-            <map to='#4e79a7'>
+            <map to='#f47230'>
               <bucket>&quot;new_zone&quot;</bucket>
             </map>
-            <map to='#79706e'>
+            <map to='#257de0'>
               <bucket>&quot;never_charged&quot;</bucket>
             </map>
-            <map to='#ffbe7d'>
+            <map to='#00b894'>
               <bucket>&quot;old_downtown&quot;</bucket>
+            </map>
+            <map to='#e9edf0'>
+              <bucket>%null%</bucket>
             </map>
           </encoding>
           <encoding attr='color' field='[none:period:nk]' type='palette'>
-            <map to='#4e79a7'>
-              <bucket>&quot;after&quot;</bucket>
-            </map>
-            <map to='#a0cbe8'>
+            <map to='#a7b4bf'>
               <bucket>&quot;before&quot;</bucket>
             </map>
-            <map to='#bab0ac'>
+            <map to='#e9edf0'>
               <bucket>&quot;transition&quot;</bucket>
+            </map>
+            <map to='#33424e'>
+              <bucket>&quot;after&quot;</bucket>
             </map>
           </encoding>
           <encoding attr='color' field='[none:service:nk]' type='palette'>
-            <map to='#4e79a7'>
+            <map to='#6a4ce2'>
               <bucket>&quot;rideshare&quot;</bucket>
             </map>
-            <map to='#79706e'>
+            <map to='#f2a600'>
               <bucket>&quot;taxi&quot;</bucket>
             </map>
           </encoding>
@@ -1602,28 +1639,49 @@
       <column caption='Change Pct' datatype='real' name='[change_pct]' role='measure' type='quantitative' />
       <column caption='Days' datatype='integer' name='[days]' role='measure' type='quantitative' />
       <column caption='Did Pct Points' datatype='real' name='[did_pct_points]' role='measure' type='quantitative' />
-      <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal' />
+      <column caption='Period' datatype='string' name='[period]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;before&quot;' value='Before' />
+          <alias key='&quot;transition&quot;' value='Transition' />
+          <alias key='&quot;after&quot;' value='After' />
+        </aliases>
+      </column>
       <column caption='Trips' datatype='integer' name='[trips]' role='measure' type='quantitative' />
-      <column caption='Zone Status' datatype='string' name='[zone_status]' role='dimension' type='nominal' />
+      <column caption='Zone Status' datatype='string' name='[zone_status]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;new_zone&quot;' value='New fee zone' />
+          <alias key='&quot;never_charged&quot;' value='Never charged' />
+          <alias key='&quot;old_downtown&quot;' value='Downtown' />
+        </aliases>
+      </column>
       <column-instance column='[period]' derivation='None' name='[none:period:nk]' pivot='key' type='nominal' />
       <column-instance column='[zone_status]' derivation='None' name='[none:zone_status:nk]' pivot='key' type='nominal' />
       <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
       <style>
         <style-rule element='mark'>
           <encoding attr='color' field='[none:period:nk]' type='palette'>
-            <map to='#4e79a7'>
-              <bucket>&quot;after&quot;</bucket>
-            </map>
-            <map to='#a0cbe8'>
+            <map to='#a7b4bf'>
               <bucket>&quot;before&quot;</bucket>
+            </map>
+            <map to='#e9edf0'>
+              <bucket>&quot;transition&quot;</bucket>
+            </map>
+            <map to='#33424e'>
+              <bucket>&quot;after&quot;</bucket>
             </map>
           </encoding>
           <encoding attr='color' field='[none:zone_status:nk]' type='palette'>
-            <map to='#4e79a7'>
+            <map to='#f47230'>
               <bucket>&quot;new_zone&quot;</bucket>
             </map>
-            <map to='#79706e'>
+            <map to='#257de0'>
               <bucket>&quot;never_charged&quot;</bucket>
+            </map>
+            <map to='#00b894'>
+              <bucket>&quot;old_downtown&quot;</bucket>
+            </map>
+            <map to='#e9edf0'>
+              <bucket>%null%</bucket>
             </map>
           </encoding>
         </style-rule>
