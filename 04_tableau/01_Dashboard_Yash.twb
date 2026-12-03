@@ -7,14 +7,13 @@
     <AnimationOnByDefault />
     <AutoCreateAndUpdateDSDPhoneLayouts />
     <DatabricksCatalog />
-    <IntuitiveSorting />
-    <IntuitiveSorting_SP2 />
     <MarkAnimation />
     <ObjectModelEncapsulateLegacy />
     <ObjectModelTableType />
     <SchemaViewerObjectModel />
     <SetMembershipControl />
     <SheetIdentifierTracking />
+    <SortTagCleanup />
     <WindowsPersistSimpleIdentifiers />
     <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
   </document-format-change-manifest>
@@ -97,7 +96,7 @@
                   <customization name='CAP_ODBC_FETCH_BUFFERS_SIZE_MASSIVE' value='no' />
                   <customization name='CAP_ODBC_FETCH_CONTINUE_ON_ERROR' value='no' />
                   <customization name='CAP_ODBC_FETCH_FORCE_VERIFY_TRUNCATE_BY_CELLSTATUS' value='no' />
-                  <customization name='CAP_ODBC_FETCH_INT_TRUNCATION_AS_ERROR' value='no' />
+                  <customization name='CAP_ODBC_FETCH_INT_TRUNCATION_AS_ERROR' value='yes' />
                   <customization name='CAP_ODBC_FORCE_SINGLE_ROW_BINDING' value='no' />
                   <customization name='CAP_ODBC_IMPORT_GETDATA_BUFFER_LARGE' value='no' />
                   <customization name='CAP_ODBC_METADATA_STRING_LENGTH_UNKNOWN' value='no' />
@@ -1394,7 +1393,7 @@
                   <customization name='CAP_ODBC_FETCH_BUFFERS_SIZE_MASSIVE' value='no' />
                   <customization name='CAP_ODBC_FETCH_CONTINUE_ON_ERROR' value='no' />
                   <customization name='CAP_ODBC_FETCH_FORCE_VERIFY_TRUNCATE_BY_CELLSTATUS' value='no' />
-                  <customization name='CAP_ODBC_FETCH_INT_TRUNCATION_AS_ERROR' value='no' />
+                  <customization name='CAP_ODBC_FETCH_INT_TRUNCATION_AS_ERROR' value='yes' />
                   <customization name='CAP_ODBC_FORCE_SINGLE_ROW_BINDING' value='no' />
                   <customization name='CAP_ODBC_IMPORT_GETDATA_BUFFER_LARGE' value='no' />
                   <customization name='CAP_ODBC_METADATA_STRING_LENGTH_UNKNOWN' value='no' />
@@ -2149,9 +2148,12 @@
           <filter class='categorical' column='[federated.00a9cde0pq9pfk15dsn4r1r1fuli].[none:period:nk]'>
             <groupfilter function='member' level='[none:period:nk]' member='&quot;after&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
-          <shelf-sorts>
-            <shelf-sort-v2 dimension-to-sort='[federated.00a9cde0pq9pfk15dsn4r1r1fuli].[none:zone_status:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.00a9cde0pq9pfk15dsn4r1r1fuli].[sum:change_pct:qk]' shelf='rows' />
-          </shelf-sorts>
+          <manual-sort column='[federated.00a9cde0pq9pfk15dsn4r1r1fuli].[none:zone_status:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;new_zone&quot;</bucket>
+              <bucket>&quot;never_charged&quot;</bucket>
+            </dictionary>
+          </manual-sort>
           <slices>
             <column>[federated.00a9cde0pq9pfk15dsn4r1r1fuli].[none:period:nk]</column>
           </slices>
@@ -2457,8 +2459,8 @@
           </layout-options>
           <size maxheight='950' minheight='950' sizing-mode='vscroll' />
           <zones>
-            <zone h='100000' id='13' type-v2='layout-basic' w='100000' x='0' y='0'>
-              <zone h='97916' id='12' param='vert' type-v2='layout-flow' w='98828' x='586' y='1042'>
+            <zone h='100000' id='19' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97916' id='18' param='vert' type-v2='layout-flow' w='98828' x='586' y='1042'>
                 <zone h='5339' id='10' type-v2='title' w='98828' x='586' y='1042'>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
@@ -2575,30 +2577,6 @@
         </edge>
       </cards>
       <viewpoint>
-        <selection-collection>
-          <tuple-selection>
-            <tuple-reference>
-              <tuple-descriptor>
-                <pane-descriptor>
-                  <x-fields>
-                    <field>[federated.00a9cde0pq9pfk15dsn4r1r1fuli].[sum:change_pct:qk]</field>
-                  </x-fields>
-                  <y-fields>
-                    <field>[federated.00a9cde0pq9pfk15dsn4r1r1fuli].[none:zone_status:nk]</field>
-                  </y-fields>
-                </pane-descriptor>
-                <columns>
-                  <field>[federated.00a9cde0pq9pfk15dsn4r1r1fuli].[none:zone_status:nk]</field>
-                  <field>[federated.00a9cde0pq9pfk15dsn4r1r1fuli].[sum:change_pct:qk]</field>
-                </columns>
-              </tuple-descriptor>
-              <tuple>
-                <value>&quot;new_zone&quot;</value>
-                <value>-2.0014084739944256</value>
-              </tuple>
-            </tuple-reference>
-          </tuple-selection>
-        </selection-collection>
         <highlight>
           <color-one-way>
             <field>[federated.00a9cde0pq9pfk15dsn4r1r1fuli].[none:period:nk]</field>
