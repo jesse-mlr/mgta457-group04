@@ -56,3 +56,15 @@ Why they exist: dashboard 2 asks whether the fee changed the kind of trips peopl
 | Shared-ride share | +0.43            | +0.84            | -1.20                 | +0.07                 |
 
 Robustness: Hyde Park's January jump (students returning) inflates fee-zone changes in both winters. Without it, the shared-ride gap vs last winter is +1.38 points instead of +0.86, and the short-trip gap -0.63 instead of -0.33 (last check in the script).
+
+## fee_daily
+
+Built by `03_gold/fee-daily-build.sql` from bronze.fee_check and dim_area. One row per day per zone group (new_zone, old_downtown, never_charged, with boundary_watch marking the edge areas), December 25, 2025 to January 21, 2026: 112 rows. fee_check was only pulled for those 28 days. Feeds dashboard 4.
+
+Why it exists: it is the proof of where and when the fee landed. Every rideshare trip pays a city charge of $1.23 outside the zone and $2.73 inside it; the share is measured among trips at exactly those two amounts (other amounts are airport and other mixed charges).
+
+Columns: trip_date, zone_status, boundary_watch, fee_charged (true from January 8), trips, trips_at_1_23, trips_at_2_73, share_at_2_73_pct (percent, 98.70 means 98.7%). Filter boundary_watch = false to match the comparison tables.
+
+What it shows: nobody paid $2.73 on January 6 or 7. On January 8 the fee zone jumps to 76.24% and reaches 98.70% by January 21; areas never charged stay under 1%.
+
+Checked against an independent recompute from the raw file: row count, dates, trips at each charge for all four groups, and seven daily shares (Saturday, December 5, 2026: pass).
