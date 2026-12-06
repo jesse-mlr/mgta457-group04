@@ -30,3 +30,29 @@ Columns: area, area_name, zone_status, boundary_watch, in_comparison (the 71 are
 Checked against an independent recompute from the raw files for all 77 areas. Summing before_trips and after_trips over the in_comparison areas gives did_2x2's numbers: new_zone -2.00%, never_charged -1.14%.
 
 Map outlines: `04_tableau/community_areas.geojson` (City of Chicago, 77 shapes). Relate it to this table on area = INT([area_numbe]); area_numbe is stored as text.
+
+## Star schema: fact_trips, dim_area, dim_date
+
+Built by `03_gold/star-schema-build.sql` from silver.rides, silver.area_zone, silver.area_context and silver.weather_daily. Every other gold table reads from these three.
+
+* `fact_trips`: one row per pickup area × date × hour × service. Measures are additive totals (trips, short_trips, shared_trips, total_fare, total_paid, total_extra, total_miles, total_seconds, total_tip, total_tolls); averages are total ÷ trips.
+* `dim_area`: one row per community area (77): zone_status, boundary_watch, median_household_income, total_population, income_group (quartile, 1 = lowest).
+* `dim_date`: one row per date, December 1 to February 28, both winters (180): day_of_week, is_weekend, winter, period (before / transition / after), is_holiday_window, temp_max_f, snow_in.
+
+Checked: one row per key; trips equal silver for every service and winter (48,016,622 in total); 6 new_zone, 3 old_downtown, 68 never_charged areas; per winter 36 before, 2 transition, 52 after days; no missing weather.
+
+## d2_share_change and d2_hourly_share
+
+Built by `03_gold/d2-tables-build.sql` from fact_trips, dim_area and dim_date, with the team rules. Feed dashboard 2.
+
+Why they exist: dashboard 2 asks whether the fee changed the kind of trips people took. The shares and their changes are computed here so Tableau only displays them.
+
+* `d2_share_change`: one row per zone × winter. Columns: short_share_before, short_share_after, shared_share_before, shared_share_after (fractions), short_change_pts, shared_change_pts (after minus before, in percentage points).
+* `d2_hourly_share`: one row per zone × winter × period × hour (288 rows). hour_share = share of that period's trips starting in that hour; it sums to 1 for each zone, winter and period.
+
+| Change (points)   | new_zone 2025-26 | new_zone 2024-25 | never_charged 2025-26 | never_charged 2024-25 |
+| ----------------- | ---------------- | ---------------- | --------------------- | --------------------- |
+| Short-trip share  | +2.34            | +3.13            | +1.29                 | +1.75                 |
+| Shared-ride share | +0.43            | +0.84            | -1.20                 | +0.07                 |
+
+Robustness: Hyde Park's January jump (students returning) inflates fee-zone changes in both winters. Without it, the shared-ride gap vs last winter is +1.38 points instead of +0.86, and the short-trip gap -0.63 instead of -0.33 (last check in the script).
