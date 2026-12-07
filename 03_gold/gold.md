@@ -68,3 +68,28 @@ Columns: trip_date, zone_status, boundary_watch, fee_charged (true from January 
 What it shows: nobody paid $2.73 on January 6 or 7. On January 8 the fee zone jumps to 76.24% and reaches 98.70% by January 21; areas never charged stay under 1%.
 
 Checked against an independent recompute from the raw file: row count, dates, trips at each charge for all four groups, and seven daily shares (Saturday, December 5, 2026: pass).
+
+## robustness and fee_revenue
+
+Built by `03_gold/robustness-build.py` (a Databricks notebook) from silver.rides, dim_area and dim_date. silver.rides keeps both the pickup and the dropoff area, which the other gold tables do not.
+
+Why they exist: the fee is charged when a ride starts or ends in the zone, but our comparison tables count trips by pickup area only, and the fee zone is richer than most areas never charged. These tables show how the headline holds up when either of those is handled, and how often six random never-charged areas look as bad as the real fee zone (the "fake-zone" test, 3,000 draws, fixed seed).
+
+robustness (8 rows): check_order, check_name, fee_winter_gap_points, last_winter_gap_points, fee_minus_last_winter_points, fake_zone_share_as_low, fake_zone_p05, fake_zone_p95 (percentage points).
+
+| Check | Fee minus last winter (points) | Fake zones as low |
+|---|---|---|
+| Team headline: pickup area, all never-charged areas | -1.37 | 28% |
+| Pickup area, 3 nearest-income areas per fee area | +0.91 | |
+| Either end of the trip, all never-charged areas | -2.89 | 5% |
+| Either end, airports left out | -3.54 | |
+| Either end, single rides only | -3.69 | |
+| Either end, never-charged areas with income of $75,000 or more | -1.24 | |
+| Either end, 3 nearest-income areas per fee area | -3.52 | |
+| Either end, fake zones drawn only from areas with income of $75,000 or more | -2.89 | 30% |
+
+Reading: a small dip, at most about 3%, that we cannot separate from normal differences between neighborhoods, especially richer ones.
+
+fee_revenue (1 row): charged_single_rides_per_day (49,182: single rides from January 8 to February 28 with an end in the new zone and no end downtown, which already paid), fee_dollars (1.50), fee_dollars_per_day (73,772), fee_dollars_per_year_at_winter_rate (about 26.9 million). Assumes dropoffs in the zone are charged, as the ordinance says; fee_daily only proves pickups.
+
+Checked against an independent recompute from the raw files (Monday, December 7, 2026: 17 of 17 pass).
