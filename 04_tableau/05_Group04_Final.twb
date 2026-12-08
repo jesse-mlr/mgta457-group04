@@ -3250,8 +3250,9 @@
         <calculation class='tableau' formula='IF [area_name] IN (&quot;Logan Square&quot;, &quot;Lower West Side&quot;, &quot;Douglas&quot;)&#10;THEN &quot;Left out of comparison&quot;&#10;ELSE [zone_status]&#10;END' />
         <aliases>
           <alias key='&quot;never_charged&quot;' value='Never charged' />
-          <alias key='&quot;new_zone&quot;' value='New Fee Zone' />
-          <alias key='&quot;old_downtown&quot;' value='Old Downtown' />
+          <alias key='&quot;new_zone&quot;' value='New fee zone' />
+          <alias key='&quot;old_downtown&quot;' value='Downtown' />
+          <alias key='&quot;Left out of comparison&quot;' value='Left out' />
         </aliases>
       </column>
       <column caption='Avg Daily Trips' datatype='real' default-format='n#,##0;-#,##0' name='[Calculation_5441693032341504]' role='measure' type='quantitative'>
@@ -3323,7 +3324,7 @@
             </map>
           </encoding>
           <encoding attr='color' field='[none:Calculation_4023737812107267:nk]' type='palette'>
-            <map to='#00b894'>
+            <map to='#8c939e'>
               <bucket>&quot;old_downtown&quot;</bucket>
             </map>
             <map to='#257de0'>
@@ -5246,8 +5247,9 @@
               <calculation class='tableau' formula='IF [area_name] IN (&quot;Logan Square&quot;, &quot;Lower West Side&quot;, &quot;Douglas&quot;)&#10;THEN &quot;Left out of comparison&quot;&#10;ELSE [zone_status]&#10;END' />
               <aliases>
                 <alias key='&quot;never_charged&quot;' value='Never charged' />
-                <alias key='&quot;new_zone&quot;' value='New Fee Zone' />
-                <alias key='&quot;old_downtown&quot;' value='Old Downtown' />
+                <alias key='&quot;new_zone&quot;' value='New fee zone' />
+                <alias key='&quot;old_downtown&quot;' value='Downtown' />
+          <alias key='&quot;Left out of comparison&quot;' value='Left out' />
               </aliases>
             </column>
             <column datatype='spatial' name='[Geometry]' role='measure' type='nominal' />
