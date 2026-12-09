@@ -5675,7 +5675,7 @@
             </zone>
             <zone h='3125' id='30' type-v2='text' w='98828' x='586' y='6381'>
               <formatted-text>
-                <run fontcolor='#4d4d4d' fontsize='11'>A small dip: −1.37 points against last winter, about the size of normal year-to-year noise</run>
+                <run fontcolor='#4d4d4d' fontsize='11'>A small dip: −1.37 points against last winter. 28% of random groups of areas did as badly.</run>
               </formatted-text>
               <zone-style>
                 <format attr='border-color' value='#444444' />
@@ -6239,13 +6239,13 @@
                   <formatted-text>
                     <run bold='true' fontsize='10'>Fee revenue</run>
                     <run>Æ&#10;</run>
-                    <run bold='true' fontcolor='#b4471a' fontsize='20'>$73,800 a day</run>
+                    <run bold='true' fontcolor='#b4471a' fontsize='20'>Up to $73,800 a day</run>
                     <run>Æ&#10;</run>
                     <run fontsize='9'>About $26.9M a year at the winter rate</run>
                     <run>Æ&#10;</run>
                     <run fontsize='9'>49,182 charged single rides a day × $1.50</run>
                     <run>Æ&#10;</run>
-                    <run fontcolor='#6b6b6b' fontsize='8'>Counts rides that start or end in the new zone, as the ordinance charges them. From gold.fee_revenue.</run>
+                    <run fontcolor='#6b6b6b' fontsize='8'>An upper bound: counts every ride that starts or ends in the new zone, at all hours. From gold.fee_revenue.</run>
                   </formatted-text>
                   <zone-style>
                     <format attr='border-color' value='#444444' />
