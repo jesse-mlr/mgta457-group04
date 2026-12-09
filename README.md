@@ -18,13 +18,12 @@ Team: Yash Tiwari, Jesse Miller, Marvi Basile, Leia Kawamura · UCSD MSBA, MGTA4
 
 ## Repository
 
-| Folder                 | Contents                                                                                                                                                            |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `01_bronze`          | Notes on the bronze layer: raw tables as loaded from the files, no cleaning                                                                                         |
-| `02_silver`          | `silver-tables-build.sql`: area_context (Census income) and weather_daily                                                                                         |
-| `03_gold`            | Build scripts for every gold table, each with its expected numbers; `gold.md` documents each table                                                                |
-| `04_tableau`         | `05_Group04_Final.twb` (final workbook, all four dashboards), the individual dashboard files, `00_Master_Template.twb`, `community_areas.geojson` for the map |
-| `design_document.md` | Design document                                                                                                                                                     |
+| Folder         | Contents                                                                                                                                                            |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `01_bronze`  | Notes on the bronze layer: raw tables as loaded from the files, no cleaning                                                                                         |
+| `02_silver`  | `silver-tables-build.sql`: area_context (Census income) and weather_daily                                                                                         |
+| `03_gold`    | Build scripts for every gold table, each with its expected numbers; `gold.md` documents each table                                                                |
+| `04_tableau` | `05_Group04_Final.twb` (final workbook, all four dashboards), the individual dashboard files, `00_Master_Template.twb`, `community_areas.geojson` for the map |
 
 ## Pipeline (Databricks, catalog `group_04`)
 
@@ -93,5 +92,5 @@ Business rules are flags, not deletions: `is_holiday_window` and `period` in dim
 | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
 | Yash Tiwari   | Bronze load; silver.rides and silver.area_zone (zone labels); gold did_checks, area_change, fee_daily, robustness and fee_revenue; Tableau master template design; D1; D3 bars and income scatter; final merged workbook; slides | D2 numbers against the raw data |
 | Jesse Miller  | silver.area_context and silver.weather_daily; GitHub repository; D3 map and final D3 dashboard                                                                                                                                   |                                 |
-| Marvi Basile  | gold.fact_trips, dim_area, dim_date and their checks; gold.d2_share_change, d2_hourly_share and the Hyde Park check; D2; master template workbook; README and gold.md documentation                                              | Slide deck against the rubric   |
-| Leia Kawamura | gold.did_2x2 and daily_trend; D4; design document                                                                                                                                                                                |                                 |
+| Marvi Basile  | gold.fact_trips, dim_area, dim_date and their checks; gold.d2_share_change, d2_hourly_share and the Hyde Park check; D2; master template workbook; README and gold.md documentation                                              | D1 dashboard and numbers, overall slide deck |
+| Leia Kawamura | gold.did_2x2 and daily_trend; D4                                                                                                                                                                                                 |                                 |
