@@ -23,7 +23,8 @@ Team: Yash Tiwari, Jesse Miller, Marvi Basile, Leia Kawamura · UCSD MSBA, MGTA4
 | `01_bronze`  | Notes on the bronze layer: raw tables as loaded from the files, no cleaning                                                                                         |
 | `02_silver`  | `silver-tables-build.sql`: area_context (Census income) and weather_daily                                                                                         |
 | `03_gold`    | Build scripts for every gold table, each with its expected numbers; `gold.md` documents each table                                                                |
-| `04_tableau` | `05_Group04_Final.twb` (final workbook, all four dashboards), the individual dashboard files, `00_Master_Template.twb`, `community_areas.geojson` for the map |
+| 04_tableau | 05_Group04_Final.twb (final workbook, all four dashboards), Group4_Dashboards.pdf (static version, our fallback), the individual dashboard files, 00_Master_Template.twb, community_areas.geojson for the map |
+| 05_presentation | MGTA457_Group4_Project.pdf: final slide deck |
 
 ## Pipeline (Databricks, catalog `group_04`)
 
