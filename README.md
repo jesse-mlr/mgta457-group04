@@ -20,8 +20,8 @@ Team: Yash Tiwari, Jesse Miller, Marvi Basile, Leia Kawamura · UCSD MSBA, MGTA4
 
 | Folder         | Contents                                                                                                                                                            |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `01_bronze`  | Notes on the bronze layer: raw tables as loaded from the files, no cleaning                                                                                         |
-| `02_silver`  | `silver-tables-build.sql`: area_context (Census income) and weather_daily                                                                                         |
+| `01_bronze`  | `bronze-pull.py`: downloads the 10 source files (runs on a laptop; API keys from environment variables). `bronze-load.py`: loads them into group_04.bronze as text, no cleaning |
+| `02_silver`  | `silver-rides-build.py`: rides (typed, both services and winters). `area-zone-build.py`: zone label per area. `silver-tables-build.sql`: area_context (Census income) and weather_daily |
 | `03_gold`    | Build scripts for every gold table, each with its expected numbers; `gold.md` documents each table                                                                |
 | 04_tableau | 05_Group04_Final.twb (final workbook, all four dashboards), Group4_Dashboards.pdf (static version, our fallback), the individual dashboard files, 00_Master_Template.twb, community_areas.geojson for the map |
 | 05_presentation | MGTA457_Group4_Project.pdf: final slide deck |
@@ -73,10 +73,11 @@ Business rules are flags, not deletions: `is_holiday_window` and `period` in dim
 
 ## How to run
 
-1. In Databricks, run the team notebooks in order: `01_bronze`, `02_silver`, `03_gold`. Start each session with `USE CATALOG group_04;`. Every script uses CREATE OR REPLACE, so a rerun gives the same result.
-2. In `03_gold`, run `star-schema-build.sql` first: every other gold table reads from it. Check that each script's results match the expected numbers in its header.
-3. Warm up the SQL warehouse, then open `04_tableau/05_Group04_Final.twb` in Tableau Desktop and sign in to Databricks (do not save the password in the file).
-4. If Tableau asks for the map file, point it to `04_tableau/community_areas.geojson`.
+1. On a laptop, set `CHICAGO_APP_TOKEN` and `CENSUS_API_KEY` as environment variables, from a working folder outside the repository run `python3 <path to repo>/01_bronze/bronze-pull.py --with-prev`, and upload the files in `data/combined/` to `/Volumes/group_04/bronze/raw/`.
+2. In Databricks, run the team notebooks in order: `01_bronze`, `02_silver`, `03_gold`. Start each session with `USE CATALOG group_04;`. Every script uses CREATE OR REPLACE, so a rerun gives the same result.
+3. In `03_gold`, run `star-schema-build.sql` first: every other gold table reads from it. Check that each script's results match the expected numbers in its header.
+4. Warm up the SQL warehouse, then open `04_tableau/05_Group04_Final.twb` in Tableau Desktop and sign in to Databricks (do not save the password in the file).
+5. If Tableau asks for the map file, point it to `04_tableau/community_areas.geojson`.
 
 ## Limitations
 
