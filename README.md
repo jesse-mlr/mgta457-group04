@@ -23,8 +23,8 @@ Team: Yash Tiwari, Jesse Miller, Marvi Basile, Leia Kawamura · UCSD MSBA, MGTA4
 | `01_bronze`  | `bronze-pull.py`: downloads the 10 source files (runs on a laptop; API keys from environment variables). `bronze-load.py`: loads them into group_04.bronze as text, no cleaning |
 | `02_silver`  | `silver-rides-build.py`: rides (typed, both services and winters). `area-zone-build.py`: zone label per area. `silver-tables-build.sql`: area_context (Census income) and weather_daily |
 | `03_gold`    | Build scripts for every gold table, each with its expected numbers; `gold.md` documents each table                                                                |
-| 04_tableau | 05_Group04_Final.twb (final workbook, all four dashboards), Group4_Dashboards.pdf (static version, our fallback), the individual dashboard files, 00_Master_Template.twb, community_areas.geojson for the map |
-| 05_presentation | MGTA457_Group4_Project.pdf: final slide deck |
+| `04_tableau` | `05_Group04_Final.twb` (final workbook, all four dashboards), `Group4_Dashboards.pdf` (static version, our fallback), the individual dashboard files, `00_Master_Template.twb`, `community_areas.geojson` for the map |
+| `05_presentation` | `MGTA457_Group4_Project.pdf`: final slide deck |
 
 ## Pipeline (Databricks, catalog `group_04`)
 
@@ -44,8 +44,8 @@ Silver cleaning rules: tract codes stay text so leading zeros are kept; the Cens
 | `fact_trips`                  | pickup area × date × hour × service                            | all     | `star-schema-build.sql` |
 | `dim_area`                    | one community area (77)                                           | all     | `star-schema-build.sql` |
 | `dim_date`                    | one date, both winters (180)                                      | all     | `star-schema-build.sql` |
-| `did_2x2`                     | zone × before/after, the headline comparison                     | D1      |                           |
-| `daily_trend`                 | day × zone, rides indexed to the before average                  | D1      |                           |
+| `did_2x2` | zone × before/after, winter 2025-26 (4): the headline comparison | D1 | `did-2x2-build.sql` |
+| `daily_trend` | date × zone × service (1,080): rides indexed to the before average | D1 | `daily-trend-build.sql` |
 | `did_checks`                  | winter × rule set (8): placebo and one-rule-at-a-time checks     | D1      | `did-checks-build.sql`  |
 | `d2_share_change`             | zone × winter: short-trip and shared-ride shares                 | D2      | `d2-tables-build.sql`   |
 | `d2_hourly_share`             | zone × winter × period × hour (288)                            | D2      | `d2-tables-build.sql`   |
@@ -94,5 +94,5 @@ Business rules are flags, not deletions: `is_holiday_window` and `period` in dim
 | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
 | Yash Tiwari   | Bronze load; silver.rides and silver.area_zone (zone labels); gold did_checks, area_change, fee_daily, robustness and fee_revenue; Tableau master template design; D1; D3 bars and income scatter; final merged workbook; slides | D2 numbers against the raw data |
 | Jesse Miller  | silver.area_context and silver.weather_daily; GitHub repository; D3 map and final D3 dashboard                                                                                                                                   |                                 |
-| Marvi Basile  | gold.fact_trips, dim_area, dim_date and their checks; gold.d2_share_change, d2_hourly_share and the Hyde Park check; D2; master template workbook; README and gold.md documentation                                              | D1 dashboard and numbers, overall slide deck |
+| Marvi Basile | gold.fact_trips, dim_area, dim_date and their checks; gold.d2_share_change, d2_hourly_share and the Hyde Park check; D2; build scripts for did_2x2 and daily_trend, verified against the existing tables; master template workbook; README and gold.md documentation; draft and final submissions | D1 dashboard and numbers; slide deck; repository completeness |
 | Leia Kawamura | gold.did_2x2 and daily_trend; D4                                                                                                                                                                                                 |                                 |
